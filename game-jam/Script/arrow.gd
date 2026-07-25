@@ -5,8 +5,7 @@ signal activated
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var number_sprite: AnimatedSprite2D = $NumberSprite
-
-var number_animation: String = "1"
+@export var number_animation: String = "1"
 var is_active: bool = false
 
 func _ready() -> void:
