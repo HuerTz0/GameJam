@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+@onready var slime: CharacterBody2D = $"."
 @onready var floor_cast: RayCast2D = $FloorCast
 @onready var wall_cast: RayCast2D = $WallCast
 
@@ -8,6 +8,9 @@ var gravity: int = ProjectSettings.get_setting("physics/2d/default_gravity")
 
 var has_landed: bool = false
 var is_turning: bool = false # <-- NEW: The silver bullet to stop the spin
+
+func _ready() -> void:
+	slime.set_deferred("visibility", true)
 
 func _physics_process(delta: float) -> void:
 	var raycast_is_touching = floor_cast.is_colliding()
@@ -60,3 +63,5 @@ func start_turn_cooldown() -> void:
 	await get_tree().create_timer(0.3).timeout
 	
 	is_turning = false
+func dies() -> void:
+	slime.set_deffered("visibility", false)
