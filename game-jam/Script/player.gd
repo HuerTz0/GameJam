@@ -8,6 +8,7 @@ const JUMP_VELOCITY = -400.0
 var delta_counter: float = 0
 var is_turning: bool = false
 var rotation_degree: float = -(PI/2)
+var dir: int = 1
 
 
 
@@ -22,11 +23,12 @@ func _physics_process(delta: float) -> void:
 		velocity.y =0
 	if Input.is_action_just_pressed("Right"):
 		is_turning = true
-	if is_turning:
-		rotation_degrees += delta * 45 
-		delta_counter += delta
+		dir = 1
 	if Input.is_action_just_pressed("Left"):
-		rotation_degrees -= delta*45
+		is_turning = true
+		dir = -1
+	if is_turning:
+		rotation_degrees += delta * 45 *dir
 		delta_counter += delta
 	if delta_counter > 1:
 		delta_counter = 0
