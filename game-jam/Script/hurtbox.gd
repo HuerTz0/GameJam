@@ -11,5 +11,7 @@ func _ready():
 	connect("area_entered", _on_area_entered)
 	
 func _on_area_entered(hitbox: Hitbox) -> void:
-	if hitbox != null and character_body_2d.has_node("spiked") :
+	if hitbox != null and character_body_2d.has_method("spiked") :
 		character_body_2d.spiked()
+	elif hitbox != null and character_body_2d.has_method("dies"):
+		character_body_2d.dies()
