@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
+@onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -9,6 +10,9 @@ const GRAV = 200.0
 var delta_counter: float = 0.0
 var is_turning: bool = false
 var dir: int = 1
+
+func ready():
+	player_hurtbox.HP.set_max_health(3)
 
 func _physics_process(delta: float) -> void:
 	var raycast_is_touching = ray_cast_2d.is_colliding()

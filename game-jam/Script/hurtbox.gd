@@ -10,5 +10,5 @@ func _ready():
 	
 func _on_area_entered(hitbox: Hitbox) -> void:
 	if hitbox != null:
-		HP.health = HP.health - hitbox.damage
+		HP.set_health(HP.health - hitbox.damage)
 		received_damage.emit(hitbox.damage)

@@ -38,6 +38,7 @@ func set_health(hp: int):
 		
 		if health == 0:
 			health_depleted.emit()
+			
 func get_health() -> int:
 	return health
 	
