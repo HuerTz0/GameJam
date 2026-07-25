@@ -5,6 +5,6 @@ var start = false
 func _ready() -> void:
 	parent_node = get_parent()
 	start=true
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if start:
 		wheel.rotation_degrees = parent_node.rotation_degrees

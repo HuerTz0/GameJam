@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://dacsrrrxal173" path="res://Scene/slime.tscn" id="6_ir8iy"]
 [ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Scene/arrow_across.tscn" id="6_kdubu"]
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="7_d21ai"]
-[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="8_4d7sh"]
 [ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="8_rj586"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
@@ -159,36 +158,6 @@ physics_layer_0/collision_layer = 1
 physics_layer_1/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_0e48y")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_4d7sh"]
-atlas = ExtResource("8_4d7sh")
-region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_idw8s"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_4d7sh")
-}],
-"loop": 1,
-"name": &"2",
-"speed": 5.0
-}]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ir8iy"]
-atlas = ExtResource("8_4d7sh")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_b4p6c"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ir8iy")
-}],
-"loop": 1,
-"name": &"1",
-"speed": 5.0
-}]
-
 [node name="Node2D" type="Node2D" unique_id=260800332]
 
 [node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("5_q6r6c")]
@@ -218,23 +187,15 @@ position = Vector2(-104, 360)
 [node name="CharacterBody2D" parent="." unique_id=1729433250 instance=ExtResource("6_ir8iy")]
 position = Vector2(-104, 488)
 
-[node name="Arrow2" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
-position = Vector2(16, 144)
+[node name="Arrow1" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
+position = Vector2(15, 151)
 rotation = 1.5707964
+number_animation = "1"
 
-[node name="NumberSprite2" type="AnimatedSprite2D" parent="Arrow2" unique_id=1622076959]
-sprite_frames = SubResource("SpriteFrames_idw8s")
-animation = &"2"
-
-[node name="Arrow1" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
-position = Vector2(-256, 96)
+[node name="Arrow2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
+position = Vector2(161, 344)
 rotation = 3.1415927
-
-[node name="NumberSprite" type="AnimatedSprite2D" parent="Arrow1" unique_id=1129101661]
-position = Vector2(-4.7683682e-07, 0)
-scale = Vector2(0.5, 0.49999988)
-sprite_frames = SubResource("SpriteFrames_b4p6c")
-animation = &"1"
+number_animation = "2"
 
 [node name="door" parent="." unique_id=2043280330 instance=ExtResource("8_rj586")]
-position = Vector2(216, 240)
+position = Vector2(161, 467)
