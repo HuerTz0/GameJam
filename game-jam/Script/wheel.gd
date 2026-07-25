@@ -7,5 +7,4 @@ func _ready() -> void:
 	start=true
 func _physics_process(delta: float) -> void:
 	if start:
-		print(parent_node.rotation_degrees)
 		wheel.rotation_degrees = parent_node.rotation_degrees

@@ -39,6 +39,6 @@ shape = SubResource("RectangleShape2D_86v2s")
 position = Vector2(8, -15.874998)
 scale = Vector2(0.28125, 0.25195315)
 sprite_frames = SubResource("SpriteFrames_idw8s")
-frame_progress = 0.5734377
+frame_progress = 0.36069041
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

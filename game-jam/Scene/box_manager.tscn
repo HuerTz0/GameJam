@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bxowph6v77wfx"]
+
+[ext_resource type="Script" uid="uid://b0yn4pa1frn37" path="res://Script/box_manager.gd" id="1_jvnwy"]
+
+[node name="BoxManager" type="Node" unique_id=430235215]
+script = ExtResource("1_jvnwy")
