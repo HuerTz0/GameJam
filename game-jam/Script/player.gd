@@ -23,6 +23,7 @@ var delay: bool = true
 var current_position: Vector2 = Vector2.ZERO
 var zoomed_out: bool = false
 var is_attacking: bool = false
+var is_perpendicular = false
 
 func _ready() -> void:
 	timedelayleft.text = "Ready"
@@ -69,7 +70,7 @@ func _unhandled_input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("Space"):
 		zoomed_out = !zoomed_out
 	if Input.is_action_just_pressed("Attack"):
-		if is_attacking or is_on_floor():
+		if is_attacking or is_on_floor() or is_perpendicular:
 			return
 		_perform_attack()
 		
@@ -90,7 +91,7 @@ func _physics_process(delta: float) -> void:
 	up_direction = Vector2.UP.rotated(rotation)
 
 	var raycast_is_touching = ray_cast_2d.is_colliding()
-	var is_perpendicular = false
+	is_perpendicular = false
 	
 	if raycast_is_touching:
 		var ray_direction = (ray_cast_2d.to_global(ray_cast_2d.target_position) - ray_cast_2d.global_position).normalized()
