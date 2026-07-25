@@ -46,6 +46,7 @@ position = Vector2(0, 1.5)
 shape = SubResource("RectangleShape2D_86v2s")
 
 [node name="Hurtbox" parent="." unique_id=1784386561 instance=ExtResource("2_vnxak")]
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=2142145474]
 position = Vector2(0, 3)
