@@ -4,10 +4,13 @@ extends CharacterBody2D
 @onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
 @onready var timer: Timer = $Timer
 @onready var camera_2d: Camera2D = $Camera2D
+@onready var wheel: Sprite2D = $wheel
+@onready var timedelayleft: Label = $timedelayleft
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 const GRAV = 200.0
+const SCALE = 2
 
 var delta_counter: float = 0.0
 var is_turning: bool = false
@@ -15,8 +18,8 @@ var dir: int = 1
 var delay: bool = true
 var current_position: Vector2 = Vector2.ZERO
 
-func ready():
-	player_hurtbox.HP.set_max_health(3)
+func _ready():
+	timedelayleft.text = "Ready"
 
 func _physics_process(delta: float) -> void:
 	var raycast_is_touching = ray_cast_2d.is_colliding()
@@ -78,9 +81,13 @@ func _physics_process(delta: float) -> void:
 	
 	#5. Camera Control
 	if Input.is_action_pressed("Space"):
-		camera_2d.zoom = Vector2(1, 1)
+		camera_2d.zoom = Vector2(2, 2)/SCALE
+		wheel.scale = SCALE*Vector2(2,2)
+		wheel.position= SCALE*Vector2(230,-100)
 	else:
 		camera_2d.zoom = Vector2(2, 2)
+		wheel.scale = Vector2(2, 2)
+		wheel.position= Vector2(230,-100)
 		
 func spiked() -> void:
 	get_tree().reload_current_scene()

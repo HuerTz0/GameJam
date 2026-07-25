@@ -92,10 +92,10 @@ tile_set = SubResource("TileSet_ib3bi")
 [node name="arrow1" parent="." unique_id=570770058 instance=ExtResource("3_gf0di")]
 position = Vector2(-41, -119)
 
-[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_2e7mn")]
-position = Vector2(-35, -257)
-
 [node name="Area2D" parent="." unique_id=1594076789 instance=ExtResource("4_6prnv")]
 position = Vector2(8, 0)
 
 [node name="BoxManager" parent="." unique_id=430235215 instance=ExtResource("6_cv2nf")]
+
+[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_2e7mn")]
+position = Vector2(-35, -257)
