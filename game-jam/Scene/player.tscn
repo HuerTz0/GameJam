@@ -24,6 +24,7 @@ shape = SubResource("CapsuleShape2D_y8w33")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=139164441]
 ignore_rotation = false
+zoom = Vector2(1.7, 1.7)
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=451638655]
 target_position = Vector2(0, 30)
@@ -41,6 +42,7 @@ wait_time = 2.0
 one_shot = true
 
 [node name="wheel" parent="." unique_id=1098930139 instance=ExtResource("4_58ae2")]
-position = Vector2(183.00002, 2.0000002)
+position = Vector2(268, -129)
+scale = Vector2(1.4453121, 1.4453121)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
