@@ -63,5 +63,7 @@ func start_turn_cooldown() -> void:
 	await get_tree().create_timer(0.3).timeout
 	
 	is_turning = false
-func dies() -> void:
-	slime.set_deferred("visibility", false)
+func take_damage() -> void:
+	# Slime death logic (e.g. play squish animation, drop loot, queue_free())
+	queue_free()
+	print("killed")

@@ -21,6 +21,7 @@ var dir: int = 1
 var delay: bool = true
 var current_position: Vector2 = Vector2.ZERO
 var zoomed_out: bool = false
+var is_attacking: bool = false
 
 func _ready() -> void:
 	timedelayleft.text = "Ready"
@@ -66,6 +67,10 @@ func _unhandled_input(_event: InputEvent) -> void:
 	
 	if Input.is_action_just_pressed("Space"):
 		zoomed_out = !zoomed_out
+	if Input.is_action_just_pressed("Attack"):
+		if is_attacking or is_on_floor():
+			return
+		_perform_attack()
 		
 	if zoomed_out:
 		camera_2d.zoom = Vector2(2, 2) / SCALE
@@ -128,7 +133,8 @@ func _physics_process(delta: float) -> void:
 		timedelayleft.text = "%.2f" % timer.time_left
 	else:
 		timedelayleft.text = "Ready"
-
+func take_damage() -> void:
+	spiked() # Calls your checkpoint reload logic!
 func spiked() -> void:
 	var reset = position
 	get_tree().call_deferred("reload_current_scene")
@@ -145,3 +151,9 @@ func _on_player_hurtbox_body_entered(_body: Node2D) -> void:
 
 func _on_player_hurtbox_area_entered(_area: Area2D) -> void:
 	pass
+func _perform_attack() -> void:
+	is_attacking = true
+	attack_collision.disabled = false
+	await get_tree().create_timer(0.5).timeout
+	attack_collision.disabled = true
+	is_attacking = false

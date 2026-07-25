@@ -133,4 +133,4 @@ position = Vector2(-355, -428)
 position = Vector2(-235, -327)
 
 [node name="CharacterBody2D2" parent="." unique_id=1729433250 instance=ExtResource("12_n5g52")]
-position = Vector2(163, -12)
+position = Vector2(-66, -10)

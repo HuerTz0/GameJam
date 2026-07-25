@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
-size = Vector2(2, 1.8281245)
+size = Vector2(2, 1.6140623)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_na5wi"]
 radius = 29.0
@@ -23,9 +23,10 @@ script = ExtResource("1_kelma")
 
 [node name="Hitbox" parent="." unique_id=1342331822 instance=ExtResource("2_ivevv")]
 position = Vector2(-113.55701, -135.8002)
+collision_layer = 2
 
 [node name="HitBox" type="CollisionShape2D" parent="Hitbox" unique_id=1260046415]
-position = Vector2(113.557014, 210.8002)
+position = Vector2(113.557014, 212.94083)
 scale = Vector2(20, 20)
 shape = SubResource("RectangleShape2D_b4p6c")
 debug_color = Color(0.97266525, 0, 0.44277385, 0.41960785)
