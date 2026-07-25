@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b66kkfm2gcbus"]
+
+[ext_resource type="PackedScene" uid="uid://beff5tf8507wc" path="res://Scene/LevelScreen.tscn" id="1_eaf3y"]
+
+[node name="GridContainer" type="GridContainer" unique_id=932195401]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Level 1" parent="." unique_id=1919653380 instance=ExtResource("1_eaf3y")]
+layout_mode = 2
+
+[node name="Level 2" parent="." unique_id=1184940483 instance=ExtResource("1_eaf3y")]
+layout_mode = 2
+
+[node name="Level 3" parent="." unique_id=964932076 instance=ExtResource("1_eaf3y")]
+layout_mode = 2
