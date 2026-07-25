@@ -113,7 +113,10 @@ func _physics_process(delta: float) -> void:
 
 	# Apply Movement
 	move_and_slide()
-	
+	for i in get_slide_collision_count():
+		var collision := get_slide_collision(i)
+		if collision.get_collider().name == "hazard":
+			spiked()
 	# UI Timer Update
 	if not delay:
 		timedelayleft.text = "%.2f" % timer.time_left
