@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://vt0lpy0sbfbi"]
 
+[ext_resource type="Script" uid="uid://cdqaulsciyccc" path="res://Script/player.gd" id="1_kelma"]
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b4p6c"]
 
-[node name="Node2D" type="Node2D" unique_id=1615683689]
+[node name="Player Node" type="Node2D" unique_id=1615683689]
+script = ExtResource("1_kelma")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1144270939]
 
@@ -12,3 +15,5 @@ shape = SubResource("CapsuleShape2D_b4p6c")
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1817853101]
 
 [node name="RayCast2D" type="RayCast2D" parent="CharacterBody2D" unique_id=7841310]
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1290780796]
