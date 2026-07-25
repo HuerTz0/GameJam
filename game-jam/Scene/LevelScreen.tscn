@@ -14,7 +14,8 @@ layout_mode = 2
 [node name="Label" type="Label" parent="." unique_id=506871778]
 layout_mode = 2
 theme_override_font_sizes/font_size = 62
-text = "Level"
+text = "
+"
 horizontal_alignment = 1
 
 [connection signal="gui_input" from="." to="." method="_on_gui_input"]
