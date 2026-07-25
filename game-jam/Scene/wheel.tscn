@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cb0nb3d8r771b"]
+
+[ext_resource type="Texture2D" uid="uid://dj12dlr5ur1ty" path="res://Sprites/wheel.png" id="1_h3cme"]
+[ext_resource type="Script" uid="uid://c3xobtordh1l0" path="res://Script/wheel.gd" id="2_remti"]
+
+[node name="wheel" type="Sprite2D" unique_id=1098930139]
+position = Vector2(1.8189894e-12, 2.3841858e-07)
+scale = Vector2(5.078125, 5.078125)
+texture = ExtResource("1_h3cme")
+script = ExtResource("2_remti")
