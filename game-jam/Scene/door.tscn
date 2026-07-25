@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://mv5sbpkmpj4j"]
 
 [ext_resource type="Texture2D" uid="uid://cehp0y03tgawo" path="res://Sprites/doorfixed.png" id="1_d5ka1"]
+[ext_resource type="Script" uid="uid://drwb2ililet5k" path="res://Script/door.gd" id="1_t1p54"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t1p54"]
 atlas = ExtResource("1_d5ka1")
@@ -72,10 +73,11 @@ size = Vector2(64, 64)
 size = Vector2(128, 10)
 
 [node name="door" type="StaticBody2D" unique_id=2043280330]
+script = ExtResource("1_t1p54")
 
 [node name="static body 2d" type="AnimatedSprite2D" parent="." unique_id=857018156]
 sprite_frames = SubResource("SpriteFrames_fyhcv")
-animation = &"opening"
+animation = &"closed"
 
 [node name="collision left" type="CollisionShape2D" parent="." unique_id=1716513829]
 position = Vector2(-96, 0)

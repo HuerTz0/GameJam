@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_q6r6c"]
 [ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Scene/arrow_across.tscn" id="6_kdubu"]
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="7_d21ai"]
+[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="8_rj586"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
 texture = ExtResource("1_wtcfe")
@@ -158,8 +159,9 @@ sources/0 = SubResource("TileSetAtlasSource_0e48y")
 
 [node name="Node2D" type="Node2D" unique_id=260800332]
 
-[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes") instance=ExtResource("5_q6r6c")]
+[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("5_q6r6c")]
 sequence_boxes = [NodePath("../Arrow1"), NodePath("../Arrow2")]
+connected_door = NodePath("../door")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=222340847]
 
@@ -186,5 +188,8 @@ position = Vector2(-16, 112)
 rotation = 1.5707964
 
 [node name="Arrow2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
-position = Vector2(32, 184)
+position = Vector2(32, 240)
 rotation = 3.1415927
+
+[node name="door" parent="." unique_id=2043280330 instance=ExtResource("8_rj586")]
+position = Vector2(40, 368)

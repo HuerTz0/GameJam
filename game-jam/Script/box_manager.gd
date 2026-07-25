@@ -3,6 +3,7 @@ class_name BoxManager
 
 # Drag and drop your box scenes/instances here IN ORDER in the Inspector
 @export var sequence_boxes: Array[Area2D] = []
+@export var connected_door: StaticBody2D
 
 var current_step: int = 0
 
@@ -36,4 +37,5 @@ func _reset_sequence() -> void:
 
 func _on_sequence_complete() -> void:
 	print("Puzzle Solved! All boxes activated in order.")
+	connected_door._open()
 	# Add any reward logic here (e.g., open a door, play a victory sound)
