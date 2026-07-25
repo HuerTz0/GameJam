@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="1_ikpnb"]
 [ext_resource type="Texture2D" uid="uid://ci1x7kqoc56ph" path="res://Sprites/tilemap1.png" id="2_6prnv"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="3_2e7mn"]
-[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="3_gf0di"]
+[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Arrows/arrow_up_2.tscn" id="3_gf0di"]
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_6prnv"]
 [ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="4_qiy81"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="6_cv2nf"]
