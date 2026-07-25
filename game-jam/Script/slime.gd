@@ -64,4 +64,4 @@ func start_turn_cooldown() -> void:
 	
 	is_turning = false
 func dies() -> void:
-	slime.set_deffered("visibility", false)
+	slime.set_deferred("visibility", false)
