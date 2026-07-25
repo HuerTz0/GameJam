@@ -5,7 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="3_2e7mn"]
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="3_gf0di"]
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_6prnv"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="4_qiy81"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="6_cv2nf"]
+[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="7_bmu5s"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gf0di"]
 texture = ExtResource("1_ikpnb")
@@ -75,6 +77,21 @@ tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_cv2nf")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1e2s"]
+atlas = ExtResource("4_qiy81")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fyhcv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1e2s")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 5.0
+}]
+
 [node name="omartester" type="Node2D" unique_id=836431149]
 
 [node name="background" type="TileMapLayer" parent="." unique_id=26941143]
@@ -86,16 +103,28 @@ tile_map_data = PackedByteArray("AAD7//v/AAABAAAAAAADAPr/AAABAAAAAAA=")
 tile_set = SubResource("TileSet_1dvqw")
 
 [node name="blocks" type="TileMapLayer" parent="." unique_id=1553866378]
-tile_map_data = PackedByteArray("AAD//wAAAAACAAAAAAAAAAAAAAACAAAAAAABAAAAAAACAAAAAAD+/wAAAAACAAAAAAD9/wAAAAACAAAAAAACAAAAAAACAAAAAAADAAAAAAACAAAAAAD8/wAAAAACAAAAAAD7/wAAAAACAAAAAAD6/wAAAAACAAAAAAD5/wAAAAACAAAAAAD4/wAAAAACAAAAAAD3/wAAAAACAAAAAAD2/wAAAAACAAAAAAD1/wAAAAACAAAAAAD0/wAAAAACAAAAAADz/wAAAAACAAAAAADy/wAAAAACAAAAAADx/wAAAAACAAAAAADw/wAAAAACAAAAAADv/wAAAAACAAAAAADu/wAAAAACAAAAAAAEAAAAAAACAAAAAAAFAAAAAAACAAAAAAAGAAAAAAACAAAAAAAHAAAAAAACAAAAAAAIAAAAAAACAAAAAAAJAAAAAAACAAAAAAAKAAAAAAACAAAAAAALAAAAAAACAAAAAAAMAP//AAAFAAAAAAAMAP7/AAAFAAAAAAAMAP3/AAAFAAAAAADt////AAADAAAAAADt//7/AAADAAAAAADt//3/AAADAAAAAADt//z/AAADAAAAAADt//v/AAADAAAAAADt//r/AAADAAAAAADt//n/AAADAAAAAADt//j/AAADAAAAAADu//f/AAAEAAAAAADv//f/AAAEAAAAAADw//f/AAAEAAAAAADx//f/AAAEAAAAAADy//f/AAAEAAAAAADz//f/AAAEAAAAAAD0//f/AAAEAAAAAAD1//f/AAAEAAAAAAD2//f/AAAEAAAAAAD3//f/AAAEAAAAAAD4//f/AAAEAAAAAAD5//f/AAAEAAAAAAD6//f/AAAEAAAAAAD7//f/AAAEAAAAAAD8//f/AAAEAAAAAAD9//f/AAAEAAAAAAD+//f/AAAEAAAAAAD///f/AAAEAAAAAAAAAPf/AAAEAAAAAAABAPf/AAAEAAAAAAACAPf/AAAEAAAAAAADAPf/AAAEAAAAAAAEAPf/AAAEAAAAAAAFAPf/AAAEAAAAAAAGAPf/AAAEAAAAAAAHAPf/AAAEAAAAAAAIAPf/AAAEAAAAAAAJAPf/AAAEAAAAAAAKAPf/AAAEAAAAAAA=")
+tile_map_data = PackedByteArray("AAD//wAAAAACAAAAAAAAAAAAAAACAAAAAAABAAAAAAACAAAAAAD+/wAAAAACAAAAAAD9/wAAAAACAAAAAAACAAAAAAACAAAAAAADAAAAAAACAAAAAAD8/wAAAAACAAAAAAD7/wAAAAACAAAAAAD6/wAAAAACAAAAAAD5/wAAAAACAAAAAAD4/wAAAAACAAAAAAD3/wAAAAACAAAAAAD2/wAAAAACAAAAAAD1/wAAAAACAAAAAAD0/wAAAAACAAAAAADz/wAAAAACAAAAAADy/wAAAAACAAAAAADx/wAAAAACAAAAAADw/wAAAAACAAAAAADv/wAAAAACAAAAAADu/wAAAAACAAAAAAAEAAAAAAACAAAAAAAFAAAAAAACAAAAAAAGAAAAAAACAAAAAAAHAAAAAAACAAAAAAAIAAAAAAACAAAAAAAJAAAAAAACAAAAAAAKAAAAAAACAAAAAAALAAAAAAACAAAAAAAMAP//AAAFAAAAAAAMAP7/AAAFAAAAAAAMAP3/AAAFAAAAAADt////AAADAAAAAADt//7/AAADAAAAAADt//3/AAADAAAAAADt//z/AAADAAAAAADt//v/AAADAAAAAADt//r/AAADAAAAAADt//n/AAADAAAAAADt//j/AAADAAAAAADu//f/AAAEAAAAAADv//f/AAAEAAAAAADw//f/AAAEAAAAAADx//f/AAAEAAAAAADy//f/AAAEAAAAAADz//f/AAAEAAAAAAD0//f/AAAEAAAAAAD1//f/AAAEAAAAAAD2//f/AAAEAAAAAAD3//f/AAAEAAAAAAD4//f/AAAEAAAAAAD5//f/AAAEAAAAAAD6//f/AAAEAAAAAAD7//f/AAAEAAAAAAD8//f/AAAEAAAAAAD9//f/AAAEAAAAAAD+//f/AAAEAAAAAAD///f/AAAEAAAAAAAAAPf/AAAEAAAAAAABAPf/AAAEAAAAAAACAPf/AAAEAAAAAAADAPf/AAAEAAAAAAAEAPf/AAAEAAAAAAAFAPf/AAAEAAAAAAAGAPf/AAAEAAAAAAAHAPf/AAAEAAAAAAAIAPf/AAAEAAAAAAAJAPf/AAAEAAAAAAAKAPf/AAAEAAAAAAAMAPj/AAAFAAAAAAALAPf/AAAEAAAAAAAMAPf/AAABAAAAAADt//f/AAABAAAAAADt/wAAAAABAAAAAAA=")
 tile_set = SubResource("TileSet_ib3bi")
 
 [node name="arrow1" parent="." unique_id=570770058 instance=ExtResource("3_gf0di")]
 position = Vector2(-41, -119)
 
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="arrow1" unique_id=1159875861]
+position = Vector2(-9.536743e-07, 3.8146973e-06)
+scale = Vector2(0.49999997, 0.49999988)
+sprite_frames = SubResource("SpriteFrames_fyhcv")
+animation = &"1"
+
 [node name="Area2D" parent="." unique_id=1594076789 instance=ExtResource("4_6prnv")]
 position = Vector2(8, 0)
 
-[node name="BoxManager" parent="." unique_id=430235215 instance=ExtResource("6_cv2nf")]
+[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("6_cv2nf")]
+sequence_boxes = [NodePath("../arrow1")]
+connected_door = NodePath("../door")
+
+[node name="door" parent="." unique_id=2043280330 instance=ExtResource("7_bmu5s")]
+position = Vector2(800, -320)
+rotation = 1.5707964
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_2e7mn")]
 position = Vector2(-35, -257)

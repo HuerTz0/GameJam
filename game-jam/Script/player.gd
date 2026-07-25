@@ -17,6 +17,7 @@ var is_turning: bool = false
 var dir: int = 1
 var delay: bool = true
 var current_position: Vector2 = Vector2.ZERO
+var zoomed_out: bool = false
 
 func _ready():
 	timedelayleft.text = "Ready"
@@ -80,7 +81,12 @@ func _physics_process(delta: float) -> void:
 	
 	
 	#5. Camera and text Control
-	if Input.is_action_pressed("Space"):
+	if Input.is_action_just_pressed("Space"):
+		if zoomed_out:
+			zoomed_out=false
+		else:
+			zoomed_out=true
+	if zoomed_out:
 		camera_2d.zoom = Vector2(2, 2)/SCALE
 		wheel.scale = SCALE*Vector2(2,2)
 		wheel.position= SCALE*Vector2(230,-100)
