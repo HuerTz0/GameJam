@@ -156,6 +156,7 @@ scale = Vector2(3.56, 4.64)
 [node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("7_iadg8")]
 position = Vector2(1871, -254)
 rotation = -1.5999905
+next_level = "uid://b66kkfm2gcbus"
 
 [node name="Spike label" type="Label" parent="." unique_id=821168466]
 offset_left = 4.0

@@ -3,14 +3,31 @@
 [ext_resource type="PackedScene" uid="uid://beff5tf8507wc" path="res://Scene/LevelScreen.tscn" id="1_eaf3y"]
 
 [node name="GridContainer" type="GridContainer" unique_id=932195401]
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme_override_constants/v_separation = 160
 
 [node name="Level 1" parent="." unique_id=1919653380 instance=ExtResource("1_eaf3y")]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+next_level = "uid://cihkosdhhqlq5"
 
 [node name="Level 2" parent="." unique_id=1184940483 instance=ExtResource("1_eaf3y")]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+next_level = "uid://dy3xl7fwjdyre"
+level_num = 2
 
 [node name="Level 3" parent="." unique_id=964932076 instance=ExtResource("1_eaf3y")]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+next_level = "uid://caddtvfpfj4wi"
+level_num = 3
