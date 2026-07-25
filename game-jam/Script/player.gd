@@ -5,34 +5,33 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
+var delta_counter: float = 0
 var is_turning: bool = false
-var rotation_degree: float = -PI/2
+var rotation_degree: float = -(PI/2)
 
-func start_turn_cooldown() -> void:
-	is_turning = true
-	
-	await get_tree().create_timer(0.2).timeout
-	
-	is_turning = false
 
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	
 	var raycast_is_touching = ray_cast_2d.is_colliding()
 	if not raycast_is_touching:
-		velocity.x += 10 * delta * cos(rotation_degree)
-		velocity.y += 10 * delta * sin(rotation_degree)
+		# 'rotation' is already built-in and kept in radians automatically!
+		velocity.x += 50 * delta * -sin(rotation)
+		velocity.y += 50 * delta * cos(rotation)
+	else:
+		velocity.x =0
+		velocity.y =0
 	if Input.is_action_just_pressed("Right"):
-		rotation_degree += PI/4
-		get_node("$.").rotation = rotation_degree
+		is_turning = true
+	if is_turning:
+		rotation_degrees += delta * 45 
+		delta_counter += delta
 	if Input.is_action_just_pressed("Left"):
-		rotation_degree -= PI/4
-		get_node("$.").rotation = rotation_degree
-	
-
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
+		rotation_degrees -= delta*45
+		delta_counter += delta
+	if delta_counter > 1:
+		delta_counter = 0
+		is_turning=false
+	print(delta)
 
 	move_and_slide()
 
