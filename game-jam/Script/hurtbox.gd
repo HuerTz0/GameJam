@@ -9,7 +9,7 @@ signal received_damage(damage: int)
 @export var HP: Health
 
 func _ready():
-	connect("area_entered", _on_area_entered)
+	pass
 
 func _on_area_entered(area: Area2D) -> void:
 	var hitbox = area as Hitbox
