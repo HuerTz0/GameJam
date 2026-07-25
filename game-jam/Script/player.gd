@@ -83,9 +83,7 @@ func _physics_process(delta: float) -> void:
 		camera_2d.zoom = Vector2(2, 2)
 		
 func spiked() -> void:
-	velocity = Vector2.ZERO
-	rotation_degrees = 0
-	global_position = current_position
+	get_tree().reload_current_scene()
 func flag_captured() -> void:
 	current_position = position
 

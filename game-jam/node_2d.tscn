@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cn7pbm6gv0r67" path="res://Scene/spike.tscn" id="3_epypp"]
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_0hol4"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_q6r6c"]
+[ext_resource type="PackedScene" uid="uid://dacsrrrxal173" path="res://Scene/slime.tscn" id="6_ir8iy"]
 [ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Scene/arrow_across.tscn" id="6_kdubu"]
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="7_d21ai"]
 [ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="8_4d7sh"]
@@ -209,10 +210,13 @@ tile_set = SubResource("TileSet_fyhcv")
 position = Vector2(-88, -56)
 
 [node name="Spike" parent="." unique_id=359992557 instance=ExtResource("3_epypp")]
-position = Vector2(-113, 362)
+position = Vector2(-224, 40)
 
 [node name="Flag" parent="." unique_id=1594076789 instance=ExtResource("4_0hol4")]
-position = Vector2(-119, 213)
+position = Vector2(-104, 360)
+
+[node name="CharacterBody2D" parent="." unique_id=1729433250 instance=ExtResource("6_ir8iy")]
+position = Vector2(-104, 488)
 
 [node name="Arrow2" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
 position = Vector2(16, 144)
@@ -223,14 +227,14 @@ sprite_frames = SubResource("SpriteFrames_idw8s")
 animation = &"2"
 
 [node name="Arrow1" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
-position = Vector2(-88, 16)
+position = Vector2(-256, 96)
 rotation = 3.1415927
 
 [node name="NumberSprite" type="AnimatedSprite2D" parent="Arrow1" unique_id=1129101661]
-position = Vector2(-4.7683716e-07, -3.8146973e-06)
+position = Vector2(-4.7683682e-07, 0)
 scale = Vector2(0.5, 0.49999988)
 sprite_frames = SubResource("SpriteFrames_b4p6c")
 animation = &"1"
 
 [node name="door" parent="." unique_id=2043280330 instance=ExtResource("8_rj586")]
-position = Vector2(40, 368)
+position = Vector2(216, 240)

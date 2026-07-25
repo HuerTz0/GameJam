@@ -2,9 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://bkkmwhuosv7rr" path="res://Sprites/slime.png" id="1_bpba4"]
 [ext_resource type="Script" uid="uid://bwncshgrjvfor" path="res://Script/slime.gd" id="1_ssh8c"]
+[ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/hitbox.tscn" id="2_bte5j"]
+[ext_resource type="PackedScene" uid="uid://dlr3dijt1ybqv" path="res://Scene/hurtbox.tscn" id="2_vnxak"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
-size = Vector2(24, 16)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86v2s"]
+size = Vector2(24, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idw8s"]
+size = Vector2(20, 14)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ssh8c"]
 atlas = ExtResource("1_bpba4")
@@ -28,21 +33,37 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rfvo2"]
+size = Vector2(14, 4)
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1729433250]
 script = ExtResource("1_ssh8c")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1632847603]
-position = Vector2(0, 2)
-shape = SubResource("RectangleShape2D_b4p6c")
+[node name="Hitbox" parent="." unique_id=1342331822 instance=ExtResource("2_bte5j")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=2045071606]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_86v2s")
+
+[node name="Hurtbox" parent="." unique_id=1784386561 instance=ExtResource("2_vnxak")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=2142145474]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_idw8s")
+debug_color = Color(0.95223504, 2.7915835e-06, 0.562118, 0.41960785)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=545386795]
 position = Vector2(5, 0)
 sprite_frames = SubResource("SpriteFrames_idw8s")
 autoplay = "default"
-frame_progress = 0.29215014
+frame_progress = 0.37992167
 
-[node name="Floorcast" type="RayCast2D" parent="." unique_id=1506443981]
+[node name="FloorCast" type="RayCast2D" parent="." unique_id=1506443981]
 target_position = Vector2(0, 10)
 
-[node name="Wallcast" type="RayCast2D" parent="." unique_id=199821754]
+[node name="WallCast" type="RayCast2D" parent="." unique_id=199821754]
 target_position = Vector2(18, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1451421462]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_rfvo2")

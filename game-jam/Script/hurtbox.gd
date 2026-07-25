@@ -1,6 +1,8 @@
 class_name Hurtbox 
 extends Area2D
+@onready var character_body_2d: CharacterBody2D = $".."
 
+@warning_ignore("unused_signal")
 signal received_damage(damage: int)
 
 @export var HP: Health
@@ -9,6 +11,5 @@ func _ready():
 	connect("area_entered", _on_area_entered)
 	
 func _on_area_entered(hitbox: Hitbox) -> void:
-	if hitbox != null:
-		HP.set_health(HP.health - hitbox.damage)
-		received_damage.emit(hitbox.damage)
+	if hitbox != null and character_body_2d.has_node("spiked") :
+		character_body_2d.spiked()
