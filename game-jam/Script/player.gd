@@ -74,7 +74,10 @@ func _physics_process(delta: float) -> void:
 	# 4. Apply Physics Movement
 	move_and_slide()
 func spiked() -> void:
+	velocity = Vector2.ZERO
 	global_position = current_position
+func flag_captured() -> void:
+	current_position = position
 
 func _on_timer_timeout() -> void:
 	delay=true

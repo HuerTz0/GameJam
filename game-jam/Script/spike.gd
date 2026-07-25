@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(node) -> void:
 	if node.has_method("spiked"):
-		node.dead()
+		node.spiked()

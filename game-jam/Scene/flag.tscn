@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://crules8symvjo"]
+
+[ext_resource type="Script" uid="uid://n15fhtyghppw" path="res://Script/flag.gd" id="1_f0web"]
+[ext_resource type="Texture2D" uid="uid://dvweiydw15fp0" path="res://Sprites/flag.png" id="1_khqe1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86v2s"]
+size = Vector2(16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0web"]
+atlas = ExtResource("1_khqe1")
+region = Rect2(128, 0, 64, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me221"]
+atlas = ExtResource("1_khqe1")
+region = Rect2(192, 0, 64, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_idw8s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f0web")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_me221")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=1594076789]
+script = ExtResource("1_f0web")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=354336288]
+position = Vector2(8, -16)
+shape = SubResource("RectangleShape2D_86v2s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1098042181]
+position = Vector2(8, -15.874998)
+scale = Vector2(0.28125, 0.25195315)
+sprite_frames = SubResource("SpriteFrames_idw8s")
+frame_progress = 0.5734377
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
