@@ -34,11 +34,11 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector2.ZERO
 
 	# 2. Input Logic
-	if Input.is_action_just_pressed("Right"):
+	if Input.is_action_just_pressed("Left"):
 		is_turning = true
 		dir = 1
 		
-	if Input.is_action_just_pressed("Left"):
+	if Input.is_action_just_pressed("Right"):
 		is_turning = true
 		dir = -1
 		
