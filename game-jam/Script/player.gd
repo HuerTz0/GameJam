@@ -6,12 +6,14 @@ extends CharacterBody2D
 @onready var camera_2d: Camera2D = $Camera2D
 @onready var wheel: Sprite2D = $wheel
 @onready var timedelayleft: Label = $timedelayleft
+@onready var attack_collision: CollisionShape2D = $Hitbox/HitBox
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 const GRAV = 300.0
 const SLOPE_ACCEL_BOOST = 27.5  # Increase this to go even faster down slopes!
 const SCALE = 2
+
 
 var delta_counter: float = 0.0
 var is_turning: bool = false
@@ -27,6 +29,7 @@ func _ready() -> void:
 	wheel.position = Vector2(230, -100)
 	timedelayleft.scale = Vector2(1, 1)
 	timedelayleft.position = Vector2(-230, -100)
+	attack_collision.disabled = true
 	
 	floor_snap_length = 0.0
 	floor_stop_on_slope = false
