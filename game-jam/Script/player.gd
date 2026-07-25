@@ -75,6 +75,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 func spiked() -> void:
 	velocity = Vector2.ZERO
+	rotation_degrees = 0
 	global_position = current_position
 func flag_captured() -> void:
 	current_position = position

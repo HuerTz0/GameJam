@@ -39,7 +39,7 @@ shape = SubResource("RectangleShape2D_b4p6c")
 position = Vector2(5, 0)
 sprite_frames = SubResource("SpriteFrames_idw8s")
 autoplay = "default"
-frame_progress = 0.59495425
+frame_progress = 0.29215014
 
 [node name="Floorcast" type="RayCast2D" parent="." unique_id=1506443981]
 target_position = Vector2(0, 10)
