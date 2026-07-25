@@ -60,7 +60,8 @@ position = Vector2(-9.536743e-07, 9.536743e-07)
 sprite_frames = SubResource("SpriteFrames_jxquk")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=1892698865]
-target_position = Vector2(0, -33)
+scale = Vector2(4, 4)
+target_position = Vector2(0, -8)
 
 [node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=396362924]
 sprite_frames = SubResource("SpriteFrames_xxta5")

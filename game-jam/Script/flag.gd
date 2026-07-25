@@ -8,7 +8,7 @@ func _ready() -> void:
 	
 func _on_body_entered(node) -> void:
 	if node.has_method("flag_captured"):
-		node.flag_captured()
+		Global.set_check(global_position)
 		if !captured:
 			animated_sprite_2d.play("achieving")
 		captured=true

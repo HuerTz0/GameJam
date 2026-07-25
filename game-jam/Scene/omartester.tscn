@@ -92,7 +92,7 @@ tile_map_data = PackedByteArray("AAD8/wAAAAACAAAAAAD7/wAAAAACAAAAAAD6/wAAAAACAAA
 tile_set = SubResource("TileSet_ib3bi")
 
 [node name="Area2D" parent="." unique_id=1594076789 instance=ExtResource("4_6prnv")]
-position = Vector2(8, 0)
+position = Vector2(12, -33)
 
 [node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("6_cv2nf")]
 sequence_boxes = [NodePath("../arrow1"), NodePath("../arrow2"), NodePath("../arrow3"), NodePath("../arrow4")]
@@ -103,14 +103,14 @@ position = Vector2(800, -320)
 rotation = 1.5707964
 
 [node name="arrow1" parent="." unique_id=1316184306 instance=ExtResource("5_b1e2s")]
-position = Vector2(-153, -65)
+position = Vector2(-173, -65)
 rotation = -1.5707964
 
 [node name="arrow2" parent="." unique_id=570770058 instance=ExtResource("3_gf0di")]
 position = Vector2(-597, -137)
 
 [node name="arrow3" parent="." unique_id=201281465 instance=ExtResource("7_1am5b")]
-position = Vector2(-503, -334)
+position = Vector2(-503, -443)
 
 [node name="arrow4" parent="." unique_id=650683791 instance=ExtResource("9_b1e2s")]
 position = Vector2(-297, -379)
@@ -123,7 +123,7 @@ position = Vector2(-66, -255)
 position = Vector2(-600, -65)
 
 [node name="Refresh2" parent="." unique_id=1517984525 instance=ExtResource("11_1am5b")]
-position = Vector2(-597, -240)
+position = Vector2(-597, -359)
 
 [node name="Refresh3" parent="." unique_id=269053368 instance=ExtResource("11_1am5b")]
 position = Vector2(-355, -428)
