@@ -27,8 +27,6 @@ func _ready() -> void:
 	wheel.position = Vector2(230, -100)
 	timedelayleft.scale = Vector2(1, 1)
 	timedelayleft.position = Vector2(-230, -100)
-	if Global.current_checkpoint_position != Vector2.INF:
-		global_position = Global.current_checkpoint_position
 	
 	floor_snap_length = 0.0
 	floor_stop_on_slope = false
@@ -123,7 +121,9 @@ func _physics_process(delta: float) -> void:
 		timedelayleft.text = "Ready"
 
 func spiked() -> void:
+	var reset = position
 	get_tree().call_deferred("reload_current_scene")
+	position = reset
 
 func flag_captured() -> void:
 	current_position = position
