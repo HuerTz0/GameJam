@@ -167,10 +167,6 @@ position = Vector2(-88, -56)
 sequence_boxes = [NodePath("../Arrow1"), NodePath("../Arrow_2")]
 connected_door = NodePath("../door")
 
-[node name="Polygon2D" type="Polygon2D" parent="." unique_id=222340847]
-
-[node name="Meow" type="Node2D" parent="." unique_id=449120209]
-
 [node name="background" type="TileMapLayer" parent="." unique_id=1920310333]
 tile_set = SubResource("TileSet_fyhcv")
 
