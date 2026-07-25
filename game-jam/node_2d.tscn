@@ -161,7 +161,7 @@ sources/0 = SubResource("TileSetAtlasSource_0e48y")
 [node name="Node2D" type="Node2D" unique_id=260800332]
 
 [node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("5_q6r6c")]
-sequence_boxes = [NodePath("../Arrow1"), NodePath("../Arrow2")]
+sequence_boxes = [NodePath("../Arrow1"), NodePath("../Arrow_2")]
 connected_door = NodePath("../door")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=222340847]
@@ -191,7 +191,7 @@ position = Vector2(-104, 488)
 position = Vector2(15, 151)
 rotation = 1.5707964
 
-[node name="Arrow2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
+[node name="Arrow_2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
 position = Vector2(161, 344)
 rotation = 3.1415927
 
