@@ -57,15 +57,13 @@ shape = SubResource("RectangleShape2D_86v2s")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=787641308]
 position = Vector2(-4.7683716e-07, 2.3841858e-07)
-scale = Vector2(0.49999997, 0.49999997)
 sprite_frames = SubResource("SpriteFrames_idw8s")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=1547654099]
-target_position = Vector2(16, -16)
+target_position = Vector2(32, -32)
 
 [node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=286772979]
 position = Vector2(0, -3.5762787e-07)
-scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_b4p6c")
 animation = &"1"
 

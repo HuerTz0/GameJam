@@ -192,8 +192,8 @@ position = Vector2(0, 181)
 rotation = 1.5707964
 
 [node name="Arrow_2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
-position = Vector2(173, 400)
+position = Vector2(176, 412)
 rotation = 3.1415927
 
 [node name="door" parent="." unique_id=2043280330 instance=ExtResource("8_rj586")]
-position = Vector2(177, 370)
+position = Vector2(272, 342)
