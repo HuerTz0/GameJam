@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c4kvaoos82lm4"]
+
+[ext_resource type="Script" uid="uid://bpf8j8p2h61ke" path="res://Script/arrow_across4.gd" id="1_3l3be"]
+[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="2_38lvx"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_1eild"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ybiwq"]
+size = Vector2(32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_edasr"]
+atlas = ExtResource("2_38lvx")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rgj7e"]
+atlas = ExtResource("2_38lvx")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yk5qp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_edasr")
+}],
+"loop": 1,
+"name": &"activated",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rgj7e")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wq18"]
+atlas = ExtResource("3_1eild")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sppbf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wq18")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=650683791]
+script = ExtResource("1_3l3be")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=101763422]
+shape = SubResource("RectangleShape2D_ybiwq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1574031633]
+position = Vector2(-4.7683716e-07, 2.3841858e-07)
+scale = Vector2(0.49999997, 0.49999997)
+sprite_frames = SubResource("SpriteFrames_yk5qp")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1451548517]
+target_position = Vector2(16, -16)
+
+[node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=1840419939]
+position = Vector2(0, -3.5762787e-07)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_sppbf")
+animation = &"1"

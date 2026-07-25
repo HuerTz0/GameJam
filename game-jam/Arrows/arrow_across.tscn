@@ -51,6 +51,7 @@ animations = [{
 
 [node name="Area2D" type="Area2D" unique_id=1960345696]
 script = ExtResource("1_rgj7e")
+number_animation = "1"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=724677515]
 shape = SubResource("RectangleShape2D_86v2s")
