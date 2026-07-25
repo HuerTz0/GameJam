@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://mkeu3qx470jx"]
 
-[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="1_5v5ir"]
-[ext_resource type="Script" uid="uid://djp0rg8wnleju" path="res://Script/arrow_across.gd" id="1_rgj7e"]
-[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_rgj7e"]
+[ext_resource type="Script" uid="uid://djp0rg8wnleju" path="res://Script/arrow_across.gd" id="1_fu3qi"]
+[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="2_5eeg8"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_vyfy7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86v2s"]
 size = Vector2(32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_edasr"]
-atlas = ExtResource("1_5v5ir")
+atlas = ExtResource("2_5eeg8")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rgj7e"]
-atlas = ExtResource("1_5v5ir")
+atlas = ExtResource("2_5eeg8")
 region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_idw8s"]
@@ -35,7 +35,7 @@ animations = [{
 }]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7wq18"]
-atlas = ExtResource("3_rgj7e")
+atlas = ExtResource("3_vyfy7")
 region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_b4p6c"]
@@ -49,9 +49,8 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Area2D" type="Area2D" unique_id=1960345696]
-script = ExtResource("1_rgj7e")
-number_animation = "1"
+[node name="Area2D2" type="Area2D" unique_id=1960345696]
+script = ExtResource("1_fu3qi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=724677515]
 shape = SubResource("RectangleShape2D_86v2s")

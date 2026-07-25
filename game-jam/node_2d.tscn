@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_0hol4"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_q6r6c"]
 [ext_resource type="PackedScene" uid="uid://dacsrrrxal173" path="res://Scene/slime.tscn" id="6_ir8iy"]
-[ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Arrows/arrow_across.tscn" id="6_kdubu"]
+[ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Arrows/arrow_across_1.tscn" id="6_kdubu"]
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Arrows/arrow_up_2.tscn" id="7_d21ai"]
 [ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="8_rj586"]
 
@@ -190,7 +190,6 @@ position = Vector2(-104, 488)
 [node name="Arrow1" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
 position = Vector2(15, 151)
 rotation = 1.5707964
-number_animation = "1"
 
 [node name="Arrow2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
 position = Vector2(161, 344)

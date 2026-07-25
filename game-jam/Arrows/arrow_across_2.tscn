@@ -1,18 +1,18 @@
-[gd_scene format=3 uid="uid://s6o77y3fghnj"]
+[gd_scene format=3 uid="uid://46wtlamx715g"]
 
-[ext_resource type="Script" uid="uid://bfmrhl2fpu5sa" path="res://Script/arrow_across3.gd" id="1_erbwk"]
-[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="2_yeaf3"]
-[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_mg6vn"]
+[ext_resource type="Script" uid="uid://cpggq22mhsnwe" path="res://Script/arrow_across2.gd" id="1_3n8no"]
+[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="2_kcx6r"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_xdggf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uj88j"]
 size = Vector2(32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_edasr"]
-atlas = ExtResource("2_yeaf3")
+atlas = ExtResource("2_kcx6r")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rgj7e"]
-atlas = ExtResource("2_yeaf3")
+atlas = ExtResource("2_kcx6r")
 region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6bu7s"]
@@ -34,37 +34,37 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_7wq18"]
-atlas = ExtResource("3_mg6vn")
-region = Rect2(0, 0, 64, 64)
+[sub_resource type="AtlasTexture" id="AtlasTexture_sfhir"]
+atlas = ExtResource("3_xdggf")
+region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_tfa4n"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_7wq18")
+"texture": SubResource("AtlasTexture_sfhir")
 }],
 "loop": 1,
-"name": &"1",
+"name": &"2",
 "speed": 5.0
 }]
 
-[node name="Area2D" type="Area2D" unique_id=201281465]
-script = ExtResource("1_erbwk")
+[node name="Area2D" type="Area2D" unique_id=1274315066]
+script = ExtResource("1_3n8no")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=45984046]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=939954062]
 shape = SubResource("RectangleShape2D_uj88j")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=191171003]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=7451861]
 position = Vector2(-4.7683716e-07, 2.3841858e-07)
 scale = Vector2(0.49999997, 0.49999997)
 sprite_frames = SubResource("SpriteFrames_6bu7s")
 
-[node name="RayCast2D" type="RayCast2D" parent="." unique_id=2001120944]
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1849147112]
 target_position = Vector2(16, -16)
 
-[node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=1157009295]
+[node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=78322543]
 position = Vector2(0, -3.5762787e-07)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_tfa4n")
-animation = &"1"
+animation = &"2"
