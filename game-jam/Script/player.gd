@@ -103,7 +103,6 @@ func _physics_process(delta: float) -> void:
 		timedelayleft.text = "%.2f" % timer.time_left
 	else:
 		timedelayleft.text = "Ready"
-		
 func spiked() -> void:
 	get_tree().call_deferred("reload_current_scene")
 func flag_captured() -> void:
@@ -111,3 +110,7 @@ func flag_captured() -> void:
 
 func _on_timer_timeout() -> void:
 	delay=true
+
+
+func _on_player_hurtbox_body_entered(body: Node2D) -> void:
+	pass # Replace with function body.

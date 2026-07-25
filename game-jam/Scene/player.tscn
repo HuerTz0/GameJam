@@ -12,7 +12,7 @@ height = 46.0
 radius = 8.0
 height = 42.0
 
-[node name="CharacterBody2D2" type="CharacterBody2D" unique_id=516391565]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=516391565]
 script = ExtResource("1_kelma")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145398350]
@@ -34,6 +34,7 @@ script = ExtResource("3_xa75v")
 metadata/_custom_type_script = "uid://ty2run5tybc3"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player Hurtbox" unique_id=1175719895]
+position = Vector2(0, 4)
 shape = SubResource("CapsuleShape2D_0n3xm")
 debug_color = Color(1.0588765e-06, 0.6464395, 0.24439165, 0.41960785)
 
@@ -51,4 +52,5 @@ offset_bottom = 23.0
 offset_transform_enabled = true
 text = "Hello"
 
+[connection signal="body_entered" from="Player Hurtbox" to="." method="_on_player_hurtbox_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

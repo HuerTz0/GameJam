@@ -67,3 +67,5 @@ target_position = Vector2(0, -16)
 scale = Vector2(0.375, 0.375)
 sprite_frames = SubResource("SpriteFrames_gth1q")
 animation = &"1"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
