@@ -6,7 +6,7 @@ signal activated
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var number_sprite: AnimatedSprite2D = $NumberSprite
 
-var number_animation: String = "1"
+var number_animation: String = "2"
 var is_active: bool = false
 
 func _ready() -> void:
