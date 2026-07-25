@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dq6latyg71iuu"]
+
+[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="1_06rd7"]
+[ext_resource type="Script" uid="uid://c1tid4n2qg4av" path="res://Script/arrow_up_4.gd" id="1_bi8mg"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="2_bi8mg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y7ygr"]
+size = Vector2(32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mfokj"]
+atlas = ExtResource("1_06rd7")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6oedt"]
+atlas = ExtResource("1_06rd7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jxquk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mfokj")
+}],
+"loop": 1,
+"name": &"activated",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6oedt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57rro"]
+atlas = ExtResource("2_bi8mg")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xxta5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_57rro")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=527703900]
+script = ExtResource("1_bi8mg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=37789402]
+shape = SubResource("RectangleShape2D_y7ygr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1256345386]
+position = Vector2(-9.536743e-07, 9.536743e-07)
+scale = Vector2(0.49999997, 0.49999997)
+sprite_frames = SubResource("SpriteFrames_jxquk")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1892698865]
+target_position = Vector2(0, -16)
+
+[node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=396362924]
+scale = Vector2(0.375, 0.375)
+sprite_frames = SubResource("SpriteFrames_xxta5")
+animation = &"4"

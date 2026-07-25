@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://foft7fkhbrmb"]
 
-[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="1_af7qi"]
-[ext_resource type="Script" uid="uid://cp1i8p7ayyp1s" path="res://Script/arrow_up_3.gd" id="1_r2sre"]
-[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="2_r2sre"]
+[ext_resource type="Script" uid="uid://cp1i8p7ayyp1s" path="res://Script/arrow_up_3.gd" id="1_1myj8"]
+[ext_resource type="Texture2D" uid="uid://c2p8oi2xn6vu" path="res://Sprites/arrowswitch.png" id="2_iiaah"]
+[ext_resource type="Texture2D" uid="uid://8sovp1v7n5yx" path="res://Sprites/numbs.png" id="3_1ncnm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6bf1"]
 size = Vector2(32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mfokj"]
-atlas = ExtResource("1_af7qi")
+atlas = ExtResource("2_iiaah")
 region = Rect2(192, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6oedt"]
-atlas = ExtResource("1_af7qi")
+atlas = ExtResource("2_iiaah")
 region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_v7jnm"]
@@ -35,7 +35,7 @@ animations = [{
 }]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o53yx"]
-atlas = ExtResource("2_r2sre")
+atlas = ExtResource("3_1ncnm")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wvi5l"]
@@ -45,12 +45,12 @@ animations = [{
 "texture": SubResource("AtlasTexture_o53yx")
 }],
 "loop": 1,
-"name": &"2",
+"name": &"3",
 "speed": 5.0
 }]
 
 [node name="Area2D" type="Area2D" unique_id=543406644]
-script = ExtResource("1_r2sre")
+script = ExtResource("1_1myj8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1860598200]
 shape = SubResource("RectangleShape2D_y6bf1")
@@ -66,4 +66,4 @@ target_position = Vector2(0, -16)
 [node name="NumberSprite" type="AnimatedSprite2D" parent="." unique_id=1499693638]
 scale = Vector2(0.375, 0.375)
 sprite_frames = SubResource("SpriteFrames_wvi5l")
-animation = &"2"
+animation = &"3"
