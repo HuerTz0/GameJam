@@ -1,40 +1,56 @@
 extends CharacterBody2D
-@onready var ray_cast_2d: RayCast2D = $RayCast2D
 
+@onready var ray_cast_2d: RayCast2D = $RayCast2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
+const GRAV = 200.0
 
-var delta_counter: float = 0
+var delta_counter: float = 0.0
 var is_turning: bool = false
-var rotation_degree: float = -(PI/2)
 var dir: int = 1
-
-
 
 func _physics_process(delta: float) -> void:
 	var raycast_is_touching = ray_cast_2d.is_colliding()
-	if not raycast_is_touching:
-		# 'rotation' is already built-in and kept in radians automatically!
-		velocity.x += 50 * delta * -sin(rotation)
-		velocity.y += 50 * delta * cos(rotation)
+	var is_perpendicular = false
+	
+	if raycast_is_touching:
+		# Calculate global ray direction & collision normal dynamically each frame
+		var ray_direction = (ray_cast_2d.to_global(ray_cast_2d.target_position) - ray_cast_2d.global_position).normalized()
+		var surface_normal = ray_cast_2d.get_collision_normal()
+		
+		# Check if ray points directly opposite to surface normal (-1.0 dot product)
+		# Using a tiny tolerance threshold (< -0.99) handles floating point errors smoothly
+		var dot = ray_direction.dot(surface_normal)
+		is_perpendicular = dot < -0.99
+
+	# 1. Gravity Logic
+	if not raycast_is_touching or not is_perpendicular:
+		# Apply gravity if not touching OR if touching at an angle
+		velocity.x += GRAV * delta * -sin(rotation)
+		velocity.y += GRAV * delta * cos(rotation)
 	else:
-		velocity.x =0
-		velocity.y =0
+		# Touching AND perpendicular -> freeze gravity
+		velocity = Vector2.ZERO
+
+	# 2. Input Logic
 	if Input.is_action_just_pressed("Right"):
 		is_turning = true
 		dir = 1
+		
 	if Input.is_action_just_pressed("Left"):
 		is_turning = true
 		dir = -1
+		
+	# 3. Turning Logic
 	if is_turning:
-		rotation_degrees += delta * 45 *dir
+		rotation_degrees += delta * 45.0 * dir
+		velocity = Vector2.ZERO
 		delta_counter += delta
-	if delta_counter > 1:
-		delta_counter = 0
-		is_turning=false
-	print(delta)
+		
+		if delta_counter > 1.0:
+			delta_counter = 0.0
+			is_turning = false
 
+	# 4. Apply Physics Movement
 	move_and_slide()
-
-	
