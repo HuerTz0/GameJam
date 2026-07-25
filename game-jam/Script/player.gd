@@ -3,6 +3,7 @@ extends CharacterBody2D
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
 @onready var timer: Timer = $Timer
+@onready var camera_2d: Camera2D = $Camera2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -39,7 +40,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		# Touching AND perpendicular -> freeze gravity
 		velocity = Vector2.ZERO
-
+	
 	# 2. Input Logic
 	if Input.is_action_just_pressed("Left") and delay:
 		is_turning = true
@@ -73,6 +74,14 @@ func _physics_process(delta: float) -> void:
 
 	# 4. Apply Physics Movement
 	move_and_slide()
+	
+	
+	#5. Camera Control
+	if Input.is_action_pressed("Space"):
+		camera_2d.zoom = Vector2(1, 1)
+	else:
+		camera_2d.zoom = Vector2(2, 2)
+		
 func spiked() -> void:
 	velocity = Vector2.ZERO
 	rotation_degrees = 0
