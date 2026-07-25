@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://vt0lpy0sbfbi"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b4p6c"]
+
+[node name="Node2D" type="Node2D" unique_id=1615683689]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1144270939]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1966030908]
+shape = SubResource("CapsuleShape2D_b4p6c")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1817853101]
+
+[node name="RayCast2D" type="RayCast2D" parent="CharacterBody2D" unique_id=7841310]
