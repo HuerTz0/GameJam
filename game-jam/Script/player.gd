@@ -1,10 +1,12 @@
 extends CharacterBody2D
+@onready var ray_cast_2d: RayCast2D = $RayCast2D
 
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
 var is_turning: bool = false
+var rotation_degree: float = -PI/2
 
 func start_turn_cooldown() -> void:
 	is_turning = true
@@ -16,20 +18,17 @@ func start_turn_cooldown() -> void:
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
-	if not is_on_floor():
-		velocity += get_gravity() * delta
 	
-
+	var raycast_is_touching = ray_cast_2d.is_colliding()
+	if not raycast_is_touching:
+		velocity.x += 10 * delta * cos(rotation_degree)
+		velocity.y += 10 * delta * sin(rotation_degree)
+	
 	
 	
 
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
-	var direction := Input.get_axis("ui_left", "ui_right")
-	if direction:
-		velocity.x = direction * SPEED
-	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
 
