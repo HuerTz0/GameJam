@@ -25,11 +25,11 @@ var is_attacking: bool = false
 
 func _ready() -> void:
 	timedelayleft.text = "Ready"
-	camera_2d.zoom = Vector2(2, 2)
-	wheel.scale = Vector2(2, 2)
-	wheel.position = Vector2(230, -100)
-	timedelayleft.scale = Vector2(1, 1)
-	timedelayleft.position = Vector2(-230, -100)
+	camera_2d.zoom = Vector2(1, 1)
+	wheel.scale = Vector2(4, 4)
+	wheel.position = Vector2(460, -200)
+	timedelayleft.scale = Vector2(2, 2)
+	timedelayleft.position = Vector2(-460, -200)
 	attack_collision.disabled = true
 	
 	floor_snap_length = 0.0
@@ -73,17 +73,17 @@ func _unhandled_input(_event: InputEvent) -> void:
 		_perform_attack()
 		
 	if zoomed_out:
-		camera_2d.zoom = Vector2(2, 2) / SCALE
-		wheel.scale = SCALE * Vector2(2, 2)
-		wheel.position = SCALE * Vector2(230, -100)
-		timedelayleft.scale = SCALE * Vector2(1, 1)
-		timedelayleft.position = SCALE * Vector2(-230, -100)
+		camera_2d.zoom = Vector2(1, 1) / SCALE
+		wheel.scale = SCALE * Vector2(4, 4)
+		wheel.position = SCALE * Vector2(460, -200)
+		timedelayleft.scale = SCALE * Vector2(2, 2)
+		timedelayleft.position = SCALE * Vector2(-460, -200)
 	else:
-		camera_2d.zoom = Vector2(2, 2)
-		wheel.scale = Vector2(2, 2)
-		wheel.position = Vector2(230, -100)
-		timedelayleft.scale = Vector2(1, 1)
-		timedelayleft.position = Vector2(-230, -100)
+		camera_2d.zoom = Vector2(1, 1)
+		wheel.scale = Vector2(4, 4)
+		wheel.position = Vector2(460, -200)
+		timedelayleft.scale = Vector2(2, 2)
+		timedelayleft.position = Vector2(-460, -200)
 
 func _physics_process(delta: float) -> void:
 	up_direction = Vector2.UP.rotated(rotation)
