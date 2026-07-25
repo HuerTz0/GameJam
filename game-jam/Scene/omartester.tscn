@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="1_ikpnb"]
 [ext_resource type="Texture2D" uid="uid://ci1x7kqoc56ph" path="res://Sprites/tilemap1.png" id="2_6prnv"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="3_2e7mn"]
+[ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_6prnv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gf0di"]
 texture = ExtResource("1_ikpnb")
@@ -88,3 +89,6 @@ tile_set = SubResource("TileSet_ib3bi")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_2e7mn")]
 position = Vector2(-35, -257)
+
+[node name="Area2D" parent="." unique_id=1594076789 instance=ExtResource("4_6prnv")]
+position = Vector2(34, -96)
