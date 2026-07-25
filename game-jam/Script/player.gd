@@ -112,5 +112,9 @@ func _on_timer_timeout() -> void:
 	delay=true
 
 
-func _on_player_hurtbox_body_entered(body: Node2D) -> void:
+func _on_player_hurtbox_body_entered(_body: Node2D) -> void:
+	pass # Replace with function body.
+
+
+func _on_player_hurtbox_area_entered(_area: Area2D) -> void:
 	pass # Replace with function body.

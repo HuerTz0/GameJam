@@ -52,5 +52,6 @@ offset_bottom = 23.0
 offset_transform_enabled = true
 text = "Hello"
 
+[connection signal="area_entered" from="Player Hurtbox" to="Player Hurtbox" method="_on_area_entered"]
 [connection signal="body_entered" from="Player Hurtbox" to="." method="_on_player_hurtbox_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
