@@ -1,6 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
 @onready var timer: Timer = $Timer
@@ -24,6 +25,7 @@ var current_position: Vector2 = Vector2.ZERO
 var zoomed_out: bool = false
 var is_attacking: bool = false
 var is_perpendicular = false
+var velmag = 0
 
 func _ready() -> void:
 	timedelayleft.text = "Ready"
@@ -130,6 +132,24 @@ func _physics_process(delta: float) -> void:
 		var collision := get_slide_collision(i)
 		if collision.get_collider().name == "hazard":
 			spiked()
+			
+	#ANIMATION :(
+	velmag = velocity.length()
+	print(velmag)
+	if velmag > 350:
+		animated_sprite_2d.play("stage5")
+	elif velmag > 250:
+		animated_sprite_2d.play("stage4")
+	elif velmag > 150:
+		animated_sprite_2d.play("stage3")
+	elif velmag > 50:
+		animated_sprite_2d.play("stage2")
+	else:
+		animated_sprite_2d.play("stage1")
+	
+	
+	
+	
 	# UI Timer Update
 	if not delay:
 		timedelayleft.text = "%.2f" % timer.time_left
