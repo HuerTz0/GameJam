@@ -50,7 +50,16 @@ func _physics_process(delta: float) -> void:
 		dir = -1
 		delay=false
 		timer.start()
-		
+	if Input.is_action_just_pressed("90Left") and delay:
+		is_turning = true
+		dir = 2
+		delay =false
+		timer.start()
+	if Input.is_action_just_pressed("90Right") and delay:
+		is_turning = true
+		dir = -2
+		delay = false
+		timer.start()
 	# 3. Turning Logic
 	if is_turning:
 		rotation_degrees += delta * 45.0 * dir

@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://b12xlubjyw83k" path="res://Sprites/world_tileset.png" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="2_0e48y"]
-[ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="3_epypp"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
 texture = ExtResource("1_wtcfe")
@@ -167,6 +166,3 @@ tile_set = SubResource("TileSet_fyhcv")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("2_0e48y")]
 position = Vector2(-106, -27)
-
-[node name="wheel" parent="CharacterBody2D" unique_id=1098930139 instance=ExtResource("3_epypp")]
-position = Vector2(154.00002, 129.00002)
