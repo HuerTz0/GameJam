@@ -103,11 +103,11 @@ position = Vector2(800, -320)
 rotation = 1.5707964
 
 [node name="arrow1" parent="." unique_id=1316184306 instance=ExtResource("5_b1e2s")]
-position = Vector2(-90, -70)
+position = Vector2(-153, -65)
 rotation = -1.5707964
 
 [node name="arrow2" parent="." unique_id=570770058 instance=ExtResource("3_gf0di")]
-position = Vector2(-604, -117)
+position = Vector2(-597, -137)
 
 [node name="arrow3" parent="." unique_id=201281465 instance=ExtResource("7_1am5b")]
 position = Vector2(-503, -334)
