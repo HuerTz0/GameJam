@@ -118,6 +118,7 @@ rotation = 1.5707964
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_2e7mn")]
 position = Vector2(-66, -255)
+collision_mask = 1
 
 [node name="Refresh" parent="." unique_id=496578676 instance=ExtResource("11_1am5b")]
 position = Vector2(-600, -65)

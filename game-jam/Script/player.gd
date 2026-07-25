@@ -32,6 +32,9 @@ func _ready() -> void:
 	floor_stop_on_slope = false
 	floor_max_angle = deg_to_rad(89.0)
 	floor_constant_speed = true
+	
+	if Global.current_checkpoint_position != Vector2.INF:
+		global_position = Global.current_checkpoint_position
 
 func _unhandled_input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("Left") and delay:
