@@ -99,7 +99,7 @@ func _physics_process(delta: float) -> void:
 		timedelayleft.text = "Ready"
 		
 func spiked() -> void:
-	get_tree().reload_current_scene()
+	get_tree().call_deferred("reload_current_scene")
 func flag_captured() -> void:
 	current_position = position
 

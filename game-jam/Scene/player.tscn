@@ -12,7 +12,7 @@ height = 46.0
 radius = 8.0
 height = 42.0
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=516391565]
+[node name="CharacterBody2D2" type="CharacterBody2D" unique_id=516391565]
 script = ExtResource("1_kelma")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145398350]
