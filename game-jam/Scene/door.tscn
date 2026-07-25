@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://mv5sbpkmpj4j"]
+
+[ext_resource type="Texture2D" uid="uid://cehp0y03tgawo" path="res://Sprites/doorfixed.png" id="1_d5ka1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t1p54"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(0, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kni7"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(1024, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmuuw"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(256, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwlx2"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(512, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nccli"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(768, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtnyr"]
+atlas = ExtResource("1_d5ka1")
+region = Rect2(1024, 0, 256, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fyhcv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t1p54")
+}],
+"loop": 0,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kni7")
+}],
+"loop": 0,
+"name": &"open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmuuw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwlx2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nccli")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtnyr")
+}],
+"loop": 0,
+"name": &"opening",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fyhcv"]
+size = Vector2(64, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ib3bi"]
+size = Vector2(64, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dvqw"]
+size = Vector2(128, 10)
+
+[node name="door" type="StaticBody2D" unique_id=2043280330]
+
+[node name="static body 2d" type="AnimatedSprite2D" parent="." unique_id=857018156]
+sprite_frames = SubResource("SpriteFrames_fyhcv")
+animation = &"opening"
+
+[node name="collision left" type="CollisionShape2D" parent="." unique_id=1716513829]
+position = Vector2(-96, 0)
+shape = SubResource("RectangleShape2D_fyhcv")
+
+[node name="collision right" type="CollisionShape2D" parent="." unique_id=597366507]
+position = Vector2(96, 0)
+shape = SubResource("RectangleShape2D_ib3bi")
+
+[node name="doorway" type="CollisionShape2D" parent="." unique_id=525967127]
+shape = SubResource("RectangleShape2D_1dvqw")
