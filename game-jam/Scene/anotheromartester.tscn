@@ -1,0 +1,68 @@
+[gd_scene format=4 uid="uid://ccjwfcl28233r"]
+
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="1_w4gp0"]
+[ext_resource type="PackedScene" uid="uid://c8aliclm2eroy" path="res://Scene/ball.tscn" id="2_wkdog"]
+[ext_resource type="Texture2D" uid="uid://ci1x7kqoc56ph" path="res://Sprites/tilemap1.png" id="3_wkdog"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fjwug"]
+texture = ExtResource("3_wkdog")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -32, 32, 32, -32, 32)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, 32, -32, 32, -32, -32)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, 32, -32, -32, 32, -32)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+12:0/0 = 0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+13:0/0 = 0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+14:0/0 = 0
+14:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+15:0/0 = 0
+15:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+15:1/0 = 0
+15:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+14:1/0 = 0
+14:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSet" id="TileSet_o8rdw"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_fjwug")
+
+[node name="Node2D" type="Node2D" unique_id=1204039966]
+
+[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("1_w4gp0")]
+position = Vector2(-93, -151)
+
+[node name="ball" parent="." unique_id=510253442 instance=ExtResource("2_wkdog")]
+position = Vector2(95, -100)
+
+[node name="blocks" type="TileMapLayer" parent="." unique_id=1783281068]
+tile_map_data = PackedByteArray("AAD//wAAAAACAAAAAAAAAAAAAAACAAAAAAABAAAAAAACAAAAAAD+/wAAAAACAAAAAAD9/wAAAAACAAAAAAACAAAAAAACAAAAAAADAAAAAAACAAAAAAD8/wAAAAACAAAAAAD7/wAAAAACAAAAAAD6/wAAAAACAAAAAAD5/wAAAAACAAAAAAD4/wAAAAACAAAAAAD3/wAAAAACAAAAAAD2/wAAAAACAAAAAAD1/wAAAAACAAAAAAD0/wAAAAACAAAAAADz/wAAAAACAAAAAADy/wAAAAACAAAAAADx/wAAAAACAAAAAADw/wAAAAACAAAAAADv/wAAAAACAAAAAADu/wAAAAACAAAAAAAEAAAAAAACAAAAAAAFAAAAAAACAAAAAAAGAAAAAAACAAAAAAAHAAAAAAACAAAAAAAIAAAAAAACAAAAAAAJAAAAAAACAAAAAAAKAAAAAAACAAAAAAALAAAAAAACAAAAAAAMAP//AAAFAAAAAAAMAP7/AAAFAAAAAAAMAP3/AAAFAAAAAADt////AAADAAAAAADt//7/AAADAAAAAADt//3/AAADAAAAAADt//z/AAADAAAAAADt//v/AAADAAAAAADt//r/AAADAAAAAADt//n/AAADAAAAAADt//j/AAADAAAAAADu//f/AAAEAAAAAADv//f/AAAEAAAAAADw//f/AAAEAAAAAADx//f/AAAEAAAAAADy//f/AAAEAAAAAADz//f/AAAEAAAAAAD0//f/AAAEAAAAAAD1//f/AAAEAAAAAAD2//f/AAAEAAAAAAD3//f/AAAEAAAAAAD4//f/AAAEAAAAAAD5//f/AAAEAAAAAAD6//f/AAAEAAAAAAD7//f/AAAEAAAAAAD8//f/AAAEAAAAAAD9//f/AAAEAAAAAAD+//f/AAAEAAAAAAD///f/AAAEAAAAAAAAAPf/AAAEAAAAAAABAPf/AAAEAAAAAAACAPf/AAAEAAAAAAADAPf/AAAEAAAAAAAEAPf/AAAEAAAAAAAFAPf/AAAEAAAAAAAGAPf/AAAEAAAAAAAHAPf/AAAEAAAAAAAIAPf/AAAEAAAAAAAJAPf/AAAEAAAAAAAKAPf/AAAEAAAAAAAMAPj/AAAFAAAAAAALAPf/AAAEAAAAAAAMAPf/AAABAAAAAADt//f/AAABAAAAAADt/wAAAAABAAAAAAA=")
+tile_set = SubResource("TileSet_o8rdw")

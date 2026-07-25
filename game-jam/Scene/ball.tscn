@@ -3,10 +3,15 @@
 [ext_resource type="Script" uid="uid://17vnor66kjyy" path="res://Script/ball.gd" id="1_0auh2"]
 [ext_resource type="Texture2D" uid="uid://b5dl5agt4w3k2" path="res://Sprites/ball.png" id="1_c2f4g"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_825kk"]
+bounce = 0.9
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_fyhcv"]
 radius = 22.022715
 
 [node name="ball" type="RigidBody2D" unique_id=510253442]
+physics_material_override = SubResource("PhysicsMaterial_825kk")
+gravity_scale = 0.0
 script = ExtResource("1_0auh2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=956076637]
