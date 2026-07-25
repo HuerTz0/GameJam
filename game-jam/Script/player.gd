@@ -79,15 +79,24 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 	
-	#5. Camera Control
+	#5. Camera and text Control
 	if Input.is_action_pressed("Space"):
 		camera_2d.zoom = Vector2(2, 2)/SCALE
 		wheel.scale = SCALE*Vector2(2,2)
 		wheel.position= SCALE*Vector2(230,-100)
+		timedelayleft.scale = SCALE*Vector2(1,1)
+		timedelayleft.position = SCALE*Vector2(-230,-100)
 	else:
 		camera_2d.zoom = Vector2(2, 2)
 		wheel.scale = Vector2(2, 2)
 		wheel.position= Vector2(230,-100)
+		timedelayleft.scale = Vector2(1,1)
+		timedelayleft.position = Vector2(-230,-100)
+		
+	if delay!=true:
+		timedelayleft.text = "%.2f" % timer.time_left
+	else:
+		timedelayleft.text = "Ready"
 		
 func spiked() -> void:
 	get_tree().reload_current_scene()
