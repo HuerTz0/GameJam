@@ -23,8 +23,12 @@ func _physics_process(delta: float) -> void:
 	if not raycast_is_touching:
 		velocity.x += 10 * delta * cos(rotation_degree)
 		velocity.y += 10 * delta * sin(rotation_degree)
-	
-	
+	if Input.is_action_just_pressed("Right"):
+		rotation_degree += PI/4
+		get_node("$.").rotation = rotation_degree
+	if Input.is_action_just_pressed("Left"):
+		rotation_degree -= PI/4
+		get_node("$.").rotation = rotation_degree
 	
 
 	# Get the input direction and handle the movement/deceleration.
