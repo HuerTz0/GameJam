@@ -12,6 +12,7 @@ var delta_counter: float = 0.0
 var is_turning: bool = false
 var dir: int = 1
 var delay: bool = true
+var current_position: Vector2 = Vector2.ZERO
 
 func ready():
 	player_hurtbox.HP.set_max_health(3)
@@ -72,7 +73,8 @@ func _physics_process(delta: float) -> void:
 
 	# 4. Apply Physics Movement
 	move_and_slide()
-
+func spiked() -> void:
+	global_position = current_position
 
 func _on_timer_timeout() -> void:
 	delay=true
