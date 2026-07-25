@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Arrows/arrow_up_2.tscn" id="7_ql0qh"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="8_r1gwk"]
 [ext_resource type="PackedScene" uid="uid://foft7fkhbrmb" path="res://Arrows/arrow_up_3.tscn" id="9_0xamh"]
+[ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="11_ql0qh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nnq5f"]
 texture = ExtResource("1_j5wkb")
@@ -57,6 +58,7 @@ sources/0 = SubResource("TileSetAtlasSource_21r4m")
 
 [node name="omarlebel" type="Node2D" unique_id=1712209234]
 script = ExtResource("1_57bqq")
+reload_time = 10.0
 
 [node name="Refreshes" type="Node" parent="." unique_id=1370222112]
 
@@ -116,3 +118,7 @@ connected_door = NodePath("../door")
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_coibp")]
 z_index = 1
 position = Vector2(-86, 461)
+
+[node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ql0qh")]
+position = Vector2(139, 499)
+next_level = "uid://caddtvfpfj4wi"

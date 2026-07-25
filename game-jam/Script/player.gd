@@ -1,3 +1,4 @@
+class_name Player
 extends CharacterBody2D
 
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
