@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
+@onready var timer: Timer = $Timer
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -10,6 +11,7 @@ const GRAV = 200.0
 var delta_counter: float = 0.0
 var is_turning: bool = false
 var dir: int = 1
+var delay: bool = true
 
 func ready():
 	player_hurtbox.HP.set_max_health(3)
@@ -38,13 +40,16 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector2.ZERO
 
 	# 2. Input Logic
-	if Input.is_action_just_pressed("Left"):
+	if Input.is_action_just_pressed("Left") and delay:
 		is_turning = true
 		dir = 1
-		
-	if Input.is_action_just_pressed("Right"):
+		delay=false
+		timer.start()
+	if Input.is_action_just_pressed("Right") and delay:
 		is_turning = true
 		dir = -1
+		delay=false
+		timer.start()
 		
 	# 3. Turning Logic
 	if is_turning:
@@ -52,9 +57,13 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector2.ZERO
 		delta_counter += delta
 		
-		if delta_counter > 1.0:
+		if delta_counter >= 1.0:
 			delta_counter = 0.0
 			is_turning = false
 
 	# 4. Apply Physics Movement
 	move_and_slide()
+
+
+func _on_timer_timeout() -> void:
+	delay=true

@@ -34,3 +34,9 @@ metadata/_custom_type_script = "uid://ty2run5tybc3"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player Hurtbox" unique_id=1175719895]
 shape = SubResource("CapsuleShape2D_0n3xm")
 debug_color = Color(1.0588765e-06, 0.6464395, 0.24439165, 0.41960785)
+
+[node name="Timer" type="Timer" parent="." unique_id=1333661640]
+wait_time = 2.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
