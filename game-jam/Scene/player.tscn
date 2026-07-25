@@ -39,7 +39,7 @@ shape = SubResource("CapsuleShape2D_0n3xm")
 debug_color = Color(1.0588765e-06, 0.6464395, 0.24439165, 0.41960785)
 
 [node name="Timer" type="Timer" parent="." unique_id=1333661640]
-wait_time = 2.0
+wait_time = 1.2
 one_shot = true
 
 [node name="wheel" parent="." unique_id=1098930139 instance=ExtResource("4_58ae2")]
