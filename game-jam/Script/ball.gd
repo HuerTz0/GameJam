@@ -10,4 +10,5 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	apply_central_force(Vector2(sin(dir),cos(dir)) * force_strength)
+	dir = character_body_2d.rotation
+	apply_central_force(Vector2(-sin(dir),cos(dir)) * force_strength)

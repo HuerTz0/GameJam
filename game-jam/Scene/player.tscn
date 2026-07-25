@@ -1,26 +1,27 @@
 [gd_scene format=3 uid="uid://vt0lpy0sbfbi"]
 
 [ext_resource type="Script" uid="uid://063y1toeugyo" path="res://Script/player.gd" id="1_kelma"]
-[ext_resource type="Texture2D" uid="uid://cbo4qlx4d4x6b" path="res://Sprites/randomguy.png" id="2_y8w33"]
+[ext_resource type="Texture2D" uid="uid://dnttai0q25fd4" path="res://Sprites/pirateSprite.png" id="2_58ae2"]
 [ext_resource type="Script" uid="uid://ty2run5tybc3" path="res://Script/hurtbox.gd" id="3_xa75v"]
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_na5wi"]
-radius = 9.0
-height = 44.0
+radius = 29.0
+height = 164.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0n3xm"]
-radius = 8.0
-height = 42.0
+radius = 31.0
+height = 164.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=516391565]
 script = ExtResource("1_kelma")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145398350]
-texture = ExtResource("2_y8w33")
+position = Vector2(-3, -60)
+texture = ExtResource("2_58ae2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1147745760]
-position = Vector2(0, 2)
+position = Vector2(1, -9)
 shape = SubResource("CapsuleShape2D_na5wi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=139164441]
@@ -28,14 +29,14 @@ ignore_rotation = false
 zoom = Vector2(1.7, 1.7)
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=451638655]
-target_position = Vector2(0, 26)
+target_position = Vector2(0, 73)
 
 [node name="Player Hurtbox" type="Area2D" parent="." unique_id=1078468386]
 script = ExtResource("3_xa75v")
 metadata/_custom_type_script = "uid://ty2run5tybc3"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player Hurtbox" unique_id=1175719895]
-position = Vector2(0, 4)
+position = Vector2(2, -10)
 shape = SubResource("CapsuleShape2D_0n3xm")
 debug_color = Color(1.0588765e-06, 0.6464395, 0.24439165, 0.41960785)
 
