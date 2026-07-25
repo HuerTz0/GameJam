@@ -4,8 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="2_0e48y"]
 [ext_resource type="PackedScene" uid="uid://cn7pbm6gv0r67" path="res://Scene/spike.tscn" id="3_epypp"]
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_0hol4"]
-[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="5_q6r6c"]
+[ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_q6r6c"]
 [ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Scene/arrow_across.tscn" id="6_kdubu"]
+[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/arrow_up.tscn" id="7_d21ai"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
 texture = ExtResource("1_wtcfe")
@@ -157,6 +158,9 @@ sources/0 = SubResource("TileSetAtlasSource_0e48y")
 
 [node name="Node2D" type="Node2D" unique_id=260800332]
 
+[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes") instance=ExtResource("5_q6r6c")]
+sequence_boxes = [NodePath("../Arrow1"), NodePath("../Arrow2")]
+
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=222340847]
 
 [node name="Meow" type="Node2D" parent="." unique_id=449120209]
@@ -169,7 +173,7 @@ tile_map_data = PackedByteArray("AADy/9L/AAAAAAEAAADx/9L/AAAAAAEAAADw/9P/AAAAAAE
 tile_set = SubResource("TileSet_fyhcv")
 
 [node name="Player" parent="." unique_id=516391565 instance=ExtResource("2_0e48y")]
-position = Vector2(-106, -27)
+position = Vector2(-88, -56)
 
 [node name="Spike" parent="." unique_id=359992557 instance=ExtResource("3_epypp")]
 position = Vector2(-113, 362)
@@ -177,10 +181,10 @@ position = Vector2(-113, 362)
 [node name="Flag" parent="." unique_id=1594076789 instance=ExtResource("4_0hol4")]
 position = Vector2(-119, 213)
 
-[node name="Arrow Up" parent="." unique_id=570770058 instance=ExtResource("5_q6r6c")]
-position = Vector2(-104, 56)
-rotation = -9.424778
+[node name="Arrow1" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
+position = Vector2(-16, 112)
+rotation = 1.5707964
 
-[node name="Arrow Across" parent="." unique_id=1960345696 instance=ExtResource("6_kdubu")]
-position = Vector2(-16, 176)
-rotation = -4.712389
+[node name="Arrow2" parent="." unique_id=570770058 instance=ExtResource("7_d21ai")]
+position = Vector2(32, 184)
+rotation = 3.1415927
