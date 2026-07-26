@@ -2,6 +2,8 @@ extends CharacterBody2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D2
 @onready var background_2: Sprite2D = $background2
 @onready var timer_2: Timer = $timer2
+@onready var leg_2: Sprite2D = $leg2
+@onready var leg_1: Sprite2D = $leg1
 
 var velmag:float = 0
 const mult= 5
@@ -11,10 +13,15 @@ var timepass: float = 0
 
 func _ready() -> void:
 	background_2.modulate.a=0
+	leg_1.modulate.a=0
+	leg_2.modulate.a=0
+	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
 	if timer2start == true:
 		background_2.modulate.a+=delta
+		leg_1.modulate.a+=delta
+		leg_2.modulate.a+=delta
 		timepass+=delta
 		if timepass>1:
 			timer2start=false

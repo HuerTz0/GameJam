@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://de5mgx8gv6e6d" path="res://Script/skinwalker_clark.gd" id="1_8dbti"]
 [ext_resource type="Texture2D" uid="uid://sl0f57xfls18" path="res://Sprites/pirateSpritefalling.png" id="2_ybx45"]
+[ext_resource type="Texture2D" uid="uid://bon7febgi818l" path="res://Sprites/startscreenbackground.png" id="3_lbbgc"]
+[ext_resource type="Texture2D" uid="uid://b2c14muus0t02" path="res://Sprites/bottomleg.png" id="4_emykq"]
+[ext_resource type="Texture2D" uid="uid://c2xjeajkqv3c0" path="res://Sprites/topleg.png" id="4_mvjjk"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r6jsd"]
 atlas = ExtResource("2_ybx45")
@@ -74,9 +77,27 @@ animations = [{
 }]
 
 [node name="SkinwalkerClark" type="CharacterBody2D" unique_id=1373261813]
+position = Vector2(0, 142)
 script = ExtResource("1_8dbti")
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=2133737321]
-position = Vector2(-3, -60)
+position = Vector2(-4, -208)
 sprite_frames = SubResource("SpriteFrames_lbbgc")
 animation = &"stage1"
+
+[node name="background2" type="Sprite2D" parent="." unique_id=1173322632]
+position = Vector2(-27.50002, -194.50008)
+scale = Vector2(2.3297665, 1.713035)
+texture = ExtResource("3_lbbgc")
+
+[node name="timer2" type="Timer" parent="." unique_id=1455826845]
+
+[node name="leg2" type="Sprite2D" parent="." unique_id=463065999]
+position = Vector2(-0.5012188, 11.498779)
+scale = Vector2(1.7188692, 1.7188692)
+texture = ExtResource("4_emykq")
+
+[node name="leg1" type="Sprite2D" parent="." unique_id=1022936541]
+position = Vector2(-66.50122, -14.501221)
+scale = Vector2(1.7188692, 1.7188692)
+texture = ExtResource("4_mvjjk")

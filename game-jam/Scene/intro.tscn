@@ -4,8 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://b8dqy4bcu7dwe" path="res://Sprites/wallTilesComplete.png" id="2_a0i4l"]
 [ext_resource type="Script" uid="uid://7617gh3pgd4c" path="res://Script/teleporter.gd" id="3_isfo8"]
 [ext_resource type="PackedScene" uid="uid://bvhfnvkn4j4a8" path="res://Scene/skinwalker_clark.tscn" id="4_002ex"]
-[ext_resource type="Texture2D" uid="uid://bon7febgi818l" path="res://Sprites/startscreenbackground.png" id="5_a0i4l"]
-[ext_resource type="Texture2D" uid="uid://c2xjeajkqv3c0" path="res://Sprites/topleg.png" id="6_isfo8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2pndx"]
 texture = ExtResource("1_002ex")
@@ -57,12 +55,8 @@ position = Vector2(34, -1356)
 zoom = Vector2(0.5, 0.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SkinwalkerClark" unique_id=973144510]
+position = Vector2(7, -53)
 shape = SubResource("CircleShape2D_fyhcv")
-
-[node name="background2" type="Sprite2D" parent="SkinwalkerClark" unique_id=2085773962]
-position = Vector2(-27.50002, -194.50008)
-scale = Vector2(2.3297665, 1.713035)
-texture = ExtResource("5_a0i4l")
 
 [node name="startbutton" type="Sprite2D" parent="SkinwalkerClark" unique_id=436153981]
 
@@ -71,13 +65,7 @@ wait_time = 5.0
 one_shot = true
 autostart = true
 
-[node name="timer2" type="Timer" parent="SkinwalkerClark" unique_id=1903852931]
-
 [node name="timer3" type="Timer" parent="SkinwalkerClark" unique_id=1281717967]
-
-[node name="Sprite2D" type="Sprite2D" parent="SkinwalkerClark" unique_id=533586464]
-texture = ExtResource("6_isfo8")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="timeout" from="SkinwalkerClark/timer1" to="SkinwalkerClark" method="_on_timer_1_timeout"]
-[connection signal="timeout" from="SkinwalkerClark/timer2" to="SkinwalkerClark" method="_on_timer_2_timeout"]
