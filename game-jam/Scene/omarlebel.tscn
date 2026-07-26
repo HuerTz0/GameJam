@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cwicsdfnjq0om" path="res://Script/omarlebel.gd" id="1_57bqq"]
 [ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="1_j5wkb"]
 [ext_resource type="Texture2D" uid="uid://b0484c24veh23" path="res://Sprites/spikeformat1.png" id="2_liyor"]
+[ext_resource type="AudioStream" uid="uid://cfmj71c1qxdg5" path="res://AudioPlayer/SEATBELTS - Piano Black (SPOTISAVER).mp3" id="2_mjl5e"]
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="3_7te3l"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="3_coibp"]
 [ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/refresh.tscn" id="4_p8kpw"]
@@ -132,6 +133,7 @@ sources/0 = SubResource("TileSetAtlasSource_21r4m")
 [node name="omarlebel" type="Node2D" unique_id=1712209234]
 script = ExtResource("1_57bqq")
 reload_time = 10.0
+bgm = ExtResource("2_mjl5e")
 
 [node name="Refreshes" type="Node" parent="." unique_id=1370222112]
 
