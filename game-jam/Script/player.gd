@@ -12,6 +12,7 @@ extends CharacterBody2D
 @onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @export_file("*.tscn") var curr_level: String
 @onready var wheela: AudioStreamPlayer2D = $"Wheel Audio"
+@onready var timerborder: Sprite2D = $timerborder
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -36,7 +37,9 @@ func _ready() -> void:
 	wheel.scale = Vector2(4, 4)
 	wheel.position = Vector2(460, -200)
 	timedelayleft.scale = Vector2(2, 2)
-	timedelayleft.position = Vector2(-460, -200)
+	timedelayleft.position = Vector2(-480, -270)
+	timerborder.position = Vector2(-441, -215)
+	timerborder.scale = Vector2(3.5,2.5)
 	attack_collision.disabled = true
 	
 	floor_snap_length = 0.0
@@ -91,13 +94,17 @@ func _unhandled_input(_event: InputEvent) -> void:
 		wheel.scale = SCALE * Vector2(4, 4)
 		wheel.position = SCALE * Vector2(460, -200)
 		timedelayleft.scale = SCALE * Vector2(2, 2)
-		timedelayleft.position = SCALE * Vector2(-460, -200)
+		timedelayleft.position = SCALE * Vector2(-480, -270)
+		timerborder.position = SCALE *Vector2(-441, -215)
+		timerborder.scale = SCALE *Vector2(3.5,2.5)
 	else:
 		camera_2d.zoom = Vector2(1, 1)
 		wheel.scale = Vector2(4, 4)
 		wheel.position = Vector2(460, -200)
 		timedelayleft.scale = Vector2(2, 2)
-		timedelayleft.position = Vector2(-460, -200)
+		timedelayleft.position = Vector2(-480, -270)
+		timerborder.position = Vector2(-441, -215)
+		timerborder.scale = Vector2(3.5,2.5)
 
 func _physics_process(delta: float) -> void:
 	up_direction = Vector2.UP.rotated(rotation)

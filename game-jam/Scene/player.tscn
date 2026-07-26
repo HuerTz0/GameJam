@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
 [ext_resource type="AudioStream" uid="uid://cly5qe8eqbhem" path="res://AudioPlayer/freesound_community-wheel-spin-click-slow-down-fast-101154.mp3" id="7_2sw5t"]
 [ext_resource type="AudioStream" uid="uid://bl044m6o1giv3" path="res://AudioPlayer/roblox-sword.mp3" id="7_p6qlh"]
+[ext_resource type="Texture2D" uid="uid://c7lxiuv0ba4x2" path="res://Sprites/TIMERBORDER.png" id="9_ij4jb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
 size = Vector2(2, 1.7070314)
@@ -191,6 +192,11 @@ one_shot = true
 [node name="wheel" parent="." unique_id=1098930139 instance=ExtResource("4_58ae2")]
 position = Vector2(250, -100)
 scale = Vector2(2, 2)
+
+[node name="timerborder" type="Sprite2D" parent="." unique_id=1033483562]
+position = Vector2(-186, -72)
+scale = Vector2(2.921875, 2.09375)
+texture = ExtResource("9_ij4jb")
 
 [node name="timedelayleft" type="Label" parent="." unique_id=1557966746]
 offset_right = 40.0
