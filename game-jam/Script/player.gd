@@ -11,6 +11,8 @@ extends CharacterBody2D
 @onready var attack_collision: CollisionShape2D = $Hitbox/HitBox
 @onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @export_file("*.tscn") var curr_level: String
+@onready var wheela: AudioStreamPlayer2D = $"Wheel Audio"
+
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 const GRAV = 300.0
@@ -50,24 +52,28 @@ func _unhandled_input(_event: InputEvent) -> void:
 		is_turning = true
 		dir = 1
 		delay = false
+		wheela.play()
 		timer.start()
 	
 	if Input.is_action_just_pressed("Right") and delay:
 		is_turning = true
 		dir = -1
 		delay = false
+		wheela.play()
 		timer.start()
 		
 	if Input.is_action_just_pressed("90Left") and delay:
 		is_turning = true
 		dir = 2
 		delay = false
+		wheela.play()
 		timer.start()
 		
 	if Input.is_action_just_pressed("90Right") and delay:
 		is_turning = true
 		dir = -2
 		delay = false
+		wheela.play()
 		timer.start()
 	
 	if Input.is_action_just_pressed("Space"):
