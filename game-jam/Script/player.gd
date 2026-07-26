@@ -137,7 +137,6 @@ func _physics_process(delta: float) -> void:
 			
 	#ANIMATION :(
 	velmag = velocity.length()
-	print(velmag)
 	if velmag > 350 and !is_attacking:
 		animated_sprite_2d.play("stage5")
 	elif velmag > 250 and !is_attacking:

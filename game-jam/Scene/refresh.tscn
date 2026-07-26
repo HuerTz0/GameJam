@@ -41,6 +41,7 @@ animations = [{
 size = Vector2(64, 64)
 
 [node name="Refresh" type="Area2D" unique_id=496578676]
+collision_layer = 128
 script = ExtResource("1_tla4y")
 
 [node name="refreshsprite" type="AnimatedSprite2D" parent="." unique_id=916242420]
