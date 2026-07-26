@@ -15,6 +15,9 @@
 [ext_resource type="PackedScene" uid="uid://dq6latyg71iuu" path="res://Arrows/arrow_up_4.tscn" id="12_cn7gn"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="13_xx4f6"]
 [ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="14_15cg6"]
+[ext_resource type="AudioStream" uid="uid://6kxo3ppctwpl" path="res://AudioPlayer/dragon-studio-epic-whoosh-478371.mp3" id="16_p5hp0"]
+[ext_resource type="AudioStream" uid="uid://doooaj76vnhru" path="res://AudioPlayer/dragon-studio-ding-402325.mp3" id="17_xx4f6"]
+[ext_resource type="AudioStream" uid="uid://cpxedu1mjiwsd" path="res://AudioPlayer/freesound_community-steam_burst-6822.mp3" id="18_15cg6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p5hp0"]
 texture = ExtResource("2_q0kue")
@@ -191,6 +194,21 @@ position = Vector2(1031, -690)
 [node name="Refresh16" parent="Refreshes" unique_id=35859869 instance=ExtResource("5_jy5ni")]
 position = Vector2(1194, -690)
 
+[node name="Refresh17" parent="Refreshes" unique_id=993862168 instance=ExtResource("5_jy5ni")]
+position = Vector2(1535, 179)
+
+[node name="Refresh18" parent="Refreshes" unique_id=1186774817 instance=ExtResource("5_jy5ni")]
+position = Vector2(1455, 350)
+
+[node name="Refresh19" parent="Refreshes" unique_id=123428483 instance=ExtResource("5_jy5ni")]
+position = Vector2(2239, 390)
+
+[node name="Refresh20" parent="Refreshes" unique_id=1708194726 instance=ExtResource("5_jy5ni")]
+position = Vector2(2139, 201)
+
+[node name="Refresh21" parent="Refreshes" unique_id=972081661 instance=ExtResource("5_jy5ni")]
+position = Vector2(2133, -260)
+
 [node name="Slimes" type="Node" parent="." unique_id=1015963629]
 
 [node name="slime1" parent="Slimes" unique_id=1729433250 instance=ExtResource("6_tufvo")]
@@ -260,17 +278,33 @@ position = Vector2(2333, 350)
 rotation = 1.279916
 next_level = "uid://b66kkfm2gcbus"
 
-[node name="Refresh" parent="." unique_id=993862168 instance=ExtResource("5_jy5ni")]
-position = Vector2(1535, 179)
+[node name="Refresh Sound" type="AudioStreamPlayer2D" parent="." unique_id=1763008040]
+stream = ExtResource("16_p5hp0")
 
-[node name="Refresh2" parent="." unique_id=1186774817 instance=ExtResource("5_jy5ni")]
-position = Vector2(1455, 350)
+[node name="ArrowTile Sound" type="AudioStreamPlayer2D" parent="." unique_id=1166885016]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
 
-[node name="Refresh3" parent="." unique_id=123428483 instance=ExtResource("5_jy5ni")]
-position = Vector2(2239, 390)
+[node name="ArrowTile Sound 2" type="AudioStreamPlayer2D" parent="." unique_id=496206422]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
+pitch_scale = 1.5
 
-[node name="Refresh4" parent="." unique_id=1708194726 instance=ExtResource("5_jy5ni")]
-position = Vector2(2139, 201)
+[node name="ArrowTile Sound 3" type="AudioStreamPlayer2D" parent="." unique_id=67624749]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
+pitch_scale = 2.0
 
-[node name="Refresh5" parent="." unique_id=972081661 instance=ExtResource("5_jy5ni")]
-position = Vector2(2133, -260)
+[node name="ArrowTile Sound 4" type="AudioStreamPlayer2D" parent="." unique_id=1409026919]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
+pitch_scale = 2.0
+
+[node name="Door Sound" type="AudioStreamPlayer2D" parent="." unique_id=454369534]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("18_15cg6")

@@ -6,6 +6,7 @@ signal activated
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var number_sprite: AnimatedSprite2D = $NumberSprite
 @export var number_animation: String = "1"
+@onready var arrow1: AudioStreamPlayer2D = $"../ArrowTile Sound"
 
 var is_active: bool = false
 
@@ -34,6 +35,7 @@ func _on_body_entered(body: Node2D) -> void:
 func set_is_active(active: bool) -> void:
 	is_active = active
 	if is_active:
+		arrow1.play()
 		animated_sprite_2d.play("activated")
 	else:
 		animated_sprite_2d.play("default")
