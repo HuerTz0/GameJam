@@ -1,6 +1,7 @@
 extends Area2D
 
 signal activated
+@onready var audio2: AudioStreamPlayer2D = $"../ArrowTile Sound 2"
 
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
@@ -33,6 +34,7 @@ func _on_body_entered(body: Node2D) -> void:
 func set_is_active(active: bool) -> void:
 	is_active = active
 	if is_active:
+		audio2.play()
 		animated_sprite_2d.play("activated")
 	else:
 		animated_sprite_2d.play("default")
