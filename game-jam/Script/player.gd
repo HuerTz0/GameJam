@@ -9,6 +9,7 @@ extends CharacterBody2D
 @onready var wheel: Sprite2D = $wheel
 @onready var timedelayleft: Label = $timedelayleft
 @onready var attack_collision: CollisionShape2D = $Hitbox/HitBox
+@onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -178,6 +179,8 @@ func _on_player_hurtbox_area_entered(_area: Area2D) -> void:
 func _perform_attack() -> void:
 	is_attacking = true
 	attack_collision.disabled = false
+	audio.play()
 	await get_tree().create_timer(0.5).timeout
+	audio.stop()
 	attack_collision.disabled = true
 	is_attacking = false

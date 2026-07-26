@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://celky6y1aix84"
+path="res://.godot/imported/01. Four Brave Champions (In-Game).mp3-329a8139d7d4d9c80b54e6e7a843f008.mp3str"
+
+[deps]
+
+source_file="res://AudioPlayer/01. Four Brave Champions (In-Game).mp3"
+dest_files=["res://.godot/imported/01. Four Brave Champions (In-Game).mp3-329a8139d7d4d9c80b54e6e7a843f008.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

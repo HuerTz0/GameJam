@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://b8ga50b0tc3dc" path="res://Sprites/pirateSpriteattacking.png" id="3_r6jsd"]
 [ext_resource type="Script" uid="uid://ty2run5tybc3" path="res://Script/hurtbox.gd" id="3_xa75v"]
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
+[ext_resource type="AudioStream" uid="uid://bl044m6o1giv3" path="res://AudioPlayer/roblox-sword.mp3" id="7_p6qlh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
 size = Vector2(2, 1.7070314)
@@ -141,6 +142,7 @@ radius = 31.0
 height = 138.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=516391565]
+z_index = 1
 collision_mask = 5
 script = ExtResource("1_kelma")
 
@@ -194,6 +196,9 @@ offset_right = 40.0
 offset_bottom = 23.0
 offset_transform_enabled = true
 text = "Hello"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=639316084]
+stream = ExtResource("7_p6qlh")
 
 [connection signal="area_entered" from="Player Hurtbox" to="Player Hurtbox" method="_on_area_entered"]
 [connection signal="body_entered" from="Player Hurtbox" to="." method="_on_player_hurtbox_body_entered"]
