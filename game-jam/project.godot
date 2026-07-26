@@ -25,6 +25,10 @@ GlobalMusic="*uid://d1nvngifigqm1"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[global_group]
+
+scene_loader=""
+
 [input]
 
 Left={

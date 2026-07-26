@@ -143,7 +143,7 @@ height = 138.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=516391565]
 z_index = 1
-collision_mask = 5
+collision_mask = 133
 script = ExtResource("1_kelma")
 
 [node name="Hitbox" parent="." unique_id=1342331822 instance=ExtResource("2_ivevv")]

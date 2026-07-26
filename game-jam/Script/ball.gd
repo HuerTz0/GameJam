@@ -1,5 +1,5 @@
 extends RigidBody2D
-@onready var character_body_2d: CharacterBody2D = $"../CharacterBody2D"
+@onready var character_body_2d: CharacterBody2D = $"../../CharacterBody2D"
 const force_strength: float = 500
 
 var dir:float = 0
@@ -9,6 +9,6 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	dir = character_body_2d.rotation
 	apply_central_force(Vector2(-sin(dir),cos(dir)) * force_strength)
