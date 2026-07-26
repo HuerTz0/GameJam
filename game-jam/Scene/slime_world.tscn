@@ -292,6 +292,18 @@ rotation = 1.279916
 stream = ExtResource("17_xx4f6")
 pitch_scale = 1.5
 
+[node name="ArrowTile Sound 3" type="AudioStreamPlayer2D" parent="." unique_id=67624749]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
+pitch_scale = 2.0
+
+[node name="ArrowTile Sound 4" type="AudioStreamPlayer2D" parent="." unique_id=1409026919]
+position = Vector2(2333, 350)
+rotation = 1.279916
+stream = ExtResource("17_xx4f6")
+pitch_scale = 2.0
+
 [node name="Door Sound" type="AudioStreamPlayer2D" parent="." unique_id=454369534]
 position = Vector2(2333, 350)
 rotation = 1.279916
