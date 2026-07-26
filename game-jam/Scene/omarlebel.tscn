@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="8_r1gwk"]
 [ext_resource type="PackedScene" uid="uid://foft7fkhbrmb" path="res://Arrows/arrow_up_3.tscn" id="9_0xamh"]
 [ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="11_ql0qh"]
+[ext_resource type="AudioStream" uid="uid://6kxo3ppctwpl" path="res://AudioPlayer/dragon-studio-epic-whoosh-478371.mp3" id="16_5tw8o"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cmqbl"]
 texture = ExtResource("3_7te3l")
@@ -228,3 +229,6 @@ curr_level = "uid://dy3xl7fwjdyre"
 [node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ql0qh")]
 position = Vector2(-320, 1556)
 next_level = "uid://b66kkfm2gcbus"
+
+[node name="Refresh Sound" type="AudioStreamPlayer2D" parent="." unique_id=880186486]
+stream = ExtResource("16_5tw8o")
