@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dimlydi7xnou1"]
 
-[ext_resource type="Script" uid="uid://0q1fcy2kr4jp" path="res://pachinko_2.gd" id="1_chv1c"]
+[ext_resource type="Script" uid="uid://0q1fcy2kr4jp" path="res://Script/pachinko_2.gd" id="1_chv1c"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="2_syao7"]
 [ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="3_tqriu"]
 [ext_resource type="PackedScene" uid="uid://d2sett8ythr6a" path="res://Arrows/arrow_up_1.tscn" id="4_lpkeo"]
