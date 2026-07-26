@@ -9,6 +9,7 @@ extends CharacterBody2D
 @onready var wheel: Sprite2D = $wheel
 @onready var timedelayleft: Label = $timedelayleft
 @onready var attack_collision: CollisionShape2D = $Hitbox/HitBox
+@onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -75,6 +76,7 @@ func _unhandled_input(_event: InputEvent) -> void:
 		if is_attacking or is_on_floor() or is_perpendicular:
 			return
 		_perform_attack()
+		
 		
 	if zoomed_out:
 		camera_2d.zoom = Vector2(1, 1) / SCALE
@@ -146,6 +148,7 @@ func _physics_process(delta: float) -> void:
 		animated_sprite_2d.play("stage2")
 	elif is_attacking:
 		animated_sprite_2d.play("attack")
+		
 	else:
 		animated_sprite_2d.play("stage1")
 	
@@ -178,6 +181,8 @@ func _on_player_hurtbox_area_entered(_area: Area2D) -> void:
 func _perform_attack() -> void:
 	is_attacking = true
 	attack_collision.disabled = false
+	audio.play(0.1)
 	await get_tree().create_timer(0.5).timeout
+	audio.stop()
 	attack_collision.disabled = true
 	is_attacking = false

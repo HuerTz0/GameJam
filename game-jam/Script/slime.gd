@@ -2,6 +2,7 @@ extends CharacterBody2D
 @onready var slime: CharacterBody2D = $"."
 @onready var floor_cast: RayCast2D = $FloorCast
 @onready var wall_cast: RayCast2D = $WallCast
+@onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 const SPEED = 50.0
 var gravity: int = ProjectSettings.get_setting("physics/2d/default_gravity")
@@ -65,5 +66,6 @@ func start_turn_cooldown() -> void:
 	is_turning = false
 func take_damage() -> void:
 	# Slime death logic (e.g. play squish animation, drop loot, queue_free())
+	audio.play()
 	queue_free()
 	print("killed")
