@@ -22,6 +22,9 @@ func play_music(new_stream: AudioStream, fade_duration: float = 1.0) -> void:
 		stop()
 
 # Helper to stop music with a fade out
+func set_volume(level: float):
+	var bus_idx = AudioServer.get_bus_index("Music")
+	AudioServer.set_bus_volume_db(bus_idx, linear_to_db(level))
 func stop_music(fade_duration: float = 1.0) -> void:
 	if playing and fade_duration > 0.0:
 		var tween = create_tween()

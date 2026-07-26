@@ -109,11 +109,12 @@ func _physics_process(delta: float) -> void:
 		# Ground hit: Freeze all sliding instantly on flat/perpendicular surfaces
 		velocity = Vector2.ZERO
 	elif is_on_floor():
-		# Slope hit: Apply boosted gravity force along the ramp angle for fast launches
 		var floor_normal = get_floor_normal()
+		if floor_normal.is_zero_approx():
+			floor_normal = Vector2.UP
 		var slope_gravity = world_gravity.slide(floor_normal)
 		velocity += slope_gravity * SLOPE_ACCEL_BOOST * delta
-	else:
+	else:	
 		# Free air gravity
 		velocity += world_gravity * delta
 
