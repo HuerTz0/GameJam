@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://cihkosdhhqlq5"]
 
+[ext_resource type="Script" uid="uid://drqnhxlow56x" path="res://Script/soren_level.gd" id="1_71pbv"]
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="1_bxxo2"]
 [ext_resource type="Texture2D" uid="uid://b8dqy4bcu7dwe" path="res://Sprites/wallTilesComplete.png" id="2_613ed"]
 [ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/refresh.tscn" id="3_613ed"]
@@ -7,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="4_iadg8"]
 [ext_resource type="PackedScene" uid="uid://cn7pbm6gv0r67" path="res://Scene/spike.tscn" id="6_yxeru"]
 [ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="7_iadg8"]
+[ext_resource type="AudioStream" uid="uid://di7trdsl7h62q" path="res://AudioPlayer/Monkeys-Spinning-Monkeys(chosic.com).mp3" id="8_3w127"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3w127"]
 texture = ExtResource("1_bxxo2")
@@ -89,6 +91,8 @@ sources/0 = SubResource("TileSetAtlasSource_3w127")
 sources/1 = SubResource("TileSetAtlasSource_71pbv")
 
 [node name="SorenLevel" type="Node2D" unique_id=161862580]
+script = ExtResource("1_71pbv")
+bgm = ExtResource("8_3w127")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=541199002]
 z_index = -1

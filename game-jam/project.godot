@@ -18,6 +18,7 @@ config/icon="res://Sprites/icon.svg"
 [autoload]
 
 Global="*uid://cytbu63u2vwv4"
+GlobalMusic="*uid://d1nvngifigqm1"
 
 [display]
 

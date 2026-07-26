@@ -116,8 +116,8 @@ connected_door = NodePath("../door")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_coibp")]
 position = Vector2(-86, 461)
-curr_level = "uid://dsrexxi1xrjrx"
+curr_level = "uid://dy3xl7fwjdyre"
 
 [node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ql0qh")]
 position = Vector2(-320, 1556)
-next_level = "uid://b66kkfm2gcbus"
+next_level = "uid://dy3xl7fwjdyre"
