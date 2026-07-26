@@ -188,12 +188,14 @@ tile_set = SubResource("TileSet_ib3bi")
 [node name="ArrowTile Sound 3" type="AudioStreamPlayer2D" parent="." unique_id=409238815]
 position = Vector2(-320, 1504)
 stream = ExtResource("8_5tw8o")
+volume_db = 8.0
 pitch_scale = 2.0
 bus = &"SFX"
 
 [node name="ArrowTile Sound 2" type="AudioStreamPlayer2D" parent="." unique_id=1916492617]
 position = Vector2(-320, 1504)
 stream = ExtResource("8_5tw8o")
+volume_db = 8.0
 pitch_scale = 1.5
 bus = &"SFX"
 
@@ -204,6 +206,7 @@ bus = &"SFX"
 
 [node name="ArrowTile Sound" type="AudioStreamPlayer2D" parent="." unique_id=815608487]
 stream = ExtResource("8_5tw8o")
+volume_db = 8.0
 bus = &"SFX"
 
 [node name="door" parent="." unique_id=2043280330 instance=ExtResource("5_3vals")]
