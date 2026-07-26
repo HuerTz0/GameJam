@@ -263,7 +263,7 @@ position = Vector2(1195, -569)
 position = Vector2(1029, -118)
 
 [node name="switch 4" parent="." unique_id=527703900 instance=ExtResource("12_cn7gn")]
-position = Vector2(828, -732)
+position = Vector2(832, -614)
 rotation = -3.1415927
 
 [node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("13_xx4f6")]
