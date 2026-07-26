@@ -10,7 +10,7 @@ extends CharacterBody2D
 @onready var timedelayleft: Label = $timedelayleft
 @onready var attack_collision: CollisionShape2D = $Hitbox/HitBox
 @onready var audio: AudioStreamPlayer2D = $AudioStreamPlayer2D
-
+@export_file("*.tscn") var curr_level: String
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 const GRAV = 300.0
@@ -132,7 +132,8 @@ func _physics_process(delta: float) -> void:
 	for i in get_slide_collision_count():
 		var collision := get_slide_collision(i)
 		if collision.get_collider().name == "hazard":
-			spiked()
+			get_tree().change_scene_to_file.call_deferred(curr_level)
+			return
 			
 	#ANIMATION :(
 	velmag = velocity.length()

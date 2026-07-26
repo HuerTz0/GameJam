@@ -58,7 +58,6 @@ sources/0 = SubResource("TileSetAtlasSource_21r4m")
 
 [node name="omarlebel" type="Node2D" unique_id=1712209234]
 script = ExtResource("1_57bqq")
-reload_time = 10.0
 
 [node name="Refreshes" type="Node" parent="." unique_id=1370222112]
 
@@ -116,8 +115,8 @@ sequence_boxes = [NodePath("../arrow1"), NodePath("../arrow2"), NodePath("../arr
 connected_door = NodePath("../door")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_coibp")]
-z_index = 1
 position = Vector2(-86, 461)
+curr_level = "uid://dsrexxi1xrjrx"
 
 [node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ql0qh")]
 position = Vector2(-320, 1556)
