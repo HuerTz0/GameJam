@@ -154,7 +154,6 @@ sources/1 = SubResource("TileSetAtlasSource_4p2xr")
 
 [node name="Node2D" type="Node2D" unique_id=94275928]
 script = ExtResource("1_chv1c")
-reload_time = 1.2
 bgm = ExtResource("2_tqriu")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("2_syao7")]
@@ -185,7 +184,7 @@ connected_door = NodePath("../door2")
 position = Vector2(1528.0001, 3982.0002)
 rotation = 0.76931244
 scale = Vector2(3.2688947, -1.606494)
-next_level = "uid://dimlydi7xnou1"
+next_level = "uid://b66kkfm2gcbus"
 
 [node name="ArrowTile Sound" type="AudioStreamPlayer2D" parent="doors and switches" unique_id=1425967674]
 stream = ExtResource("6_lpkeo")

@@ -10,9 +10,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
 theme_override_constants/v_separation = 160
+columns = 2
 script = ExtResource("1_lcluu")
 bgm = ExtResource("3_rwb3y")
 
@@ -35,3 +34,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 next_level = "uid://dimlydi7xnou1"
 level_num = 3
+
+[node name="Level 4" parent="." unique_id=1392341409 instance=ExtResource("1_eaf3y")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+next_level = "uid://dimlydi7xnou1"
+level_num = 4
