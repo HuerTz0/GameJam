@@ -3,11 +3,32 @@
 [ext_resource type="Script" uid="uid://063y1toeugyo" path="res://Script/player.gd" id="1_kelma"]
 [ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/hitbox.tscn" id="2_ivevv"]
 [ext_resource type="Texture2D" uid="uid://sl0f57xfls18" path="res://Sprites/pirateSpritefalling.png" id="3_ivevv"]
+[ext_resource type="Texture2D" uid="uid://b8ga50b0tc3dc" path="res://Sprites/pirateSpriteattacking.png" id="3_r6jsd"]
 [ext_resource type="Script" uid="uid://ty2run5tybc3" path="res://Script/hurtbox.gd" id="3_xa75v"]
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
-size = Vector2(2, 1.6140623)
+size = Vector2(2, 1.7070314)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dof7"]
+atlas = ExtResource("3_r6jsd")
+region = Rect2(0, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ao7i"]
+atlas = ExtResource("3_r6jsd")
+region = Rect2(128, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1sypm"]
+atlas = ExtResource("3_r6jsd")
+region = Rect2(256, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fn0wv"]
+atlas = ExtResource("3_r6jsd")
+region = Rect2(128, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqmt2"]
+atlas = ExtResource("3_r6jsd")
+region = Rect2(0, 0, 128, 256)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r6jsd"]
 atlas = ExtResource("3_ivevv")
@@ -35,6 +56,38 @@ region = Rect2(640, 0, 128, 256)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fyhcv"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dof7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ao7i")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_1sypm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fn0wv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqmt2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fn0wv")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_1sypm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fn0wv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqmt2")
+}],
+"loop": 1,
+"name": &"attack",
+"speed": 13.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_r6jsd")
@@ -81,7 +134,7 @@ animations = [{
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_na5wi"]
 radius = 29.0
-height = 164.0
+height = 146.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0n3xm"]
 radius = 31.0
@@ -96,7 +149,7 @@ position = Vector2(-113.55701, -135.8002)
 collision_layer = 2
 
 [node name="HitBox" type="CollisionShape2D" parent="Hitbox" unique_id=1260046415]
-position = Vector2(113.557014, 212.94083)
+position = Vector2(113.55701, 197.72989)
 scale = Vector2(20, 20)
 shape = SubResource("RectangleShape2D_b4p6c")
 debug_color = Color(0.97266525, 0, 0.44277385, 0.41960785)
@@ -104,8 +157,8 @@ debug_color = Color(0.97266525, 0, 0.44277385, 0.41960785)
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=86848295]
 position = Vector2(-3, -60)
 sprite_frames = SubResource("SpriteFrames_fyhcv")
-animation = &"stage5"
-frame_progress = 0.63310564
+animation = &"attack"
+frame_progress = 0.81471306
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1147745760]
 position = Vector2(1, -9)
@@ -117,7 +170,7 @@ zoom = Vector2(1.7, 1.7)
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=451638655]
 scale = Vector2(4, 4)
-target_position = Vector2(0, 19.5)
+target_position = Vector2(0, 16.75)
 
 [node name="Player Hurtbox" type="Area2D" parent="." unique_id=1078468386]
 script = ExtResource("3_xa75v")

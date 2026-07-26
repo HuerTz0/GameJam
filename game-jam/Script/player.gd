@@ -136,14 +136,16 @@ func _physics_process(delta: float) -> void:
 	#ANIMATION :(
 	velmag = velocity.length()
 	print(velmag)
-	if velmag > 350:
+	if velmag > 350 and !is_attacking:
 		animated_sprite_2d.play("stage5")
-	elif velmag > 250:
+	elif velmag > 250 and !is_attacking:
 		animated_sprite_2d.play("stage4")
-	elif velmag > 150:
+	elif velmag > 150 and !is_attacking:
 		animated_sprite_2d.play("stage3")
-	elif velmag > 50:
+	elif velmag > 50 and !is_attacking:
 		animated_sprite_2d.play("stage2")
+	elif is_attacking:
+		animated_sprite_2d.play("attack")
 	else:
 		animated_sprite_2d.play("stage1")
 	
