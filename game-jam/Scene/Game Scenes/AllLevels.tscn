@@ -2,11 +2,14 @@
 
 <<<<<<< Updated upstream:game-jam/Scene/AllLevels.tscn
 [ext_resource type="PackedScene" uid="uid://beff5tf8507wc" path="res://Scene/LevelScreen.tscn" id="1_eaf3y"]
+<<<<<<< HEAD:game-jam/Scene/Game Scenes/AllLevels.tscn
 [ext_resource type="Script" uid="uid://cbr3fcs1ib2sd" path="res://Script/all_levels.gd" id="1_lcluu"]
 [ext_resource type="AudioStream" uid="uid://uky2kmgcc662" path="res://Audio/01. Four Brave Champions (In-Game).mp3" id="3_rwb3y"]
 =======
 [ext_resource type="PackedScene" uid="uid://beff5tf8507wc" path="res://Scene/Game Scenes/LevelScreen.tscn" id="1_eaf3y"]
 >>>>>>> Stashed changes:game-jam/Scene/Game Scenes/AllLevels.tscn
+=======
+>>>>>>> parent of 0c5fc58 (Audio fun added):game-jam/Scene/AllLevels.tscn
 
 [node name="GridContainer" type="GridContainer" unique_id=932195401]
 anchors_preset = 15
@@ -17,7 +20,6 @@ grow_vertical = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 theme_override_constants/v_separation = 160
-script = ExtResource("1_lcluu")
 
 [node name="Level 1" parent="." unique_id=1919653380 instance=ExtResource("1_eaf3y")]
 layout_mode = 2
@@ -38,7 +40,3 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 next_level = "uid://caddtvfpfj4wi"
 level_num = 3
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2034375965]
-stream = ExtResource("3_rwb3y")
-parameters/looping = true

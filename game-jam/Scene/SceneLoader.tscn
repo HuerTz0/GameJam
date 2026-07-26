@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bgxfwtxsh3vbe"]
+
+[ext_resource type="Script" uid="uid://5d02271f5w54" path="res://Script/scene_loader.gd" id="1_qkd4e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
+size = Vector2(128, 50)
+
+[node name="Area2D" type="Area2D" unique_id=1051938368 groups=["Player"]]
+collision_layer = 5
+script = ExtResource("1_qkd4e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1044840827]
+shape = SubResource("RectangleShape2D_b4p6c")
+debug_color = Color(0.41647628, 0.6052643, 0, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

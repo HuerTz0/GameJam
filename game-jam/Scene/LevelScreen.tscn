@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cwf5q5jfmxqi0"]
+
+[ext_resource type="Script" uid="uid://1qt31cushl73" path="res://Script/level_screen.gd" id="1_ekfab"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=1919653380]
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("1_ekfab")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1493216807]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="." unique_id=506871778]
+layout_mode = 2
+theme_override_font_sizes/font_size = 62
+text = "Level: 1"
+horizontal_alignment = 1
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
