@@ -82,6 +82,9 @@ func _unhandled_input(_event: InputEvent) -> void:
 		if is_attacking or is_on_floor() or is_perpendicular:
 			return
 		_perform_attack()
+	if Input.is_action_just_pressed("Level"):
+		get_tree().call_deferred("change_scene_to_file","res://Scene/AllLevels.tscn")
+		return
 		
 	if zoomed_out:
 		camera_2d.zoom = Vector2(1, 1) / SCALE
