@@ -1,6 +1,6 @@
 class_name Player
 extends CharacterBody2D
-
+# hello i am saving the repo
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var ray_cast_2d: RayCast2D = $RayCast2D
 @onready var player_hurtbox: Hurtbox = $"Player Hurtbox"
