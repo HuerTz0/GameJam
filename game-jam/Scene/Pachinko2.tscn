@@ -151,6 +151,7 @@ sources/1 = SubResource("TileSetAtlasSource_4p2xr")
 
 [node name="Node2D" type="Node2D" unique_id=94275928]
 script = ExtResource("1_chv1c")
+reload_time = 1.2
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("2_syao7")]
 position = Vector2(8, -52)
