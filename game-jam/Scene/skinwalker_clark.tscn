@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://bvhfnvkn4j4a8"]
+
+[ext_resource type="Script" uid="uid://de5mgx8gv6e6d" path="res://Script/skinwalker_clark.gd" id="1_8dbti"]
+[ext_resource type="Texture2D" uid="uid://sl0f57xfls18" path="res://Sprites/pirateSpritefalling.png" id="2_ybx45"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6jsd"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(0, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p6qlh"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(128, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sw5t"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(256, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ij4jb"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(384, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c68nv"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(512, 0, 128, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c31lq"]
+atlas = ExtResource("2_ybx45")
+region = Rect2(640, 0, 128, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lbbgc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r6jsd")
+}],
+"loop": 1,
+"name": &"stage1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p6qlh")
+}],
+"loop": 1,
+"name": &"stage2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sw5t")
+}],
+"loop": 1,
+"name": &"stage3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ij4jb")
+}],
+"loop": 1,
+"name": &"stage4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c68nv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c31lq")
+}],
+"loop": 1,
+"name": &"stage5",
+"speed": 10.0
+}]
+
+[node name="SkinwalkerClark" type="CharacterBody2D" unique_id=1373261813]
+script = ExtResource("1_8dbti")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=2133737321]
+position = Vector2(-3, -60)
+sprite_frames = SubResource("SpriteFrames_lbbgc")
+animation = &"stage1"

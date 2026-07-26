@@ -3,7 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="1_002ex"]
 [ext_resource type="Texture2D" uid="uid://b8dqy4bcu7dwe" path="res://Sprites/wallTilesComplete.png" id="2_a0i4l"]
 [ext_resource type="Script" uid="uid://7617gh3pgd4c" path="res://Script/teleporter.gd" id="3_isfo8"]
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="4_c3yw3"]
+[ext_resource type="PackedScene" uid="uid://bvhfnvkn4j4a8" path="res://Scene/skinwalker_clark.tscn" id="4_002ex"]
+[ext_resource type="Texture2D" uid="uid://bon7febgi818l" path="res://Sprites/startscreenbackground.png" id="5_a0i4l"]
+[ext_resource type="Texture2D" uid="uid://c2xjeajkqv3c0" path="res://Sprites/topleg.png" id="6_isfo8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2pndx"]
 texture = ExtResource("1_002ex")
@@ -26,7 +28,10 @@ tile_size = Vector2i(64, 64)
 sources/0 = SubResource("TileSetAtlasSource_jrtmy")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fyhcv"]
-size = Vector2(231, 51)
+size = Vector2(231, 265.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fyhcv"]
+radius = 25.495098
 
 [node name="Node2D" type="Node2D" unique_id=676130445]
 
@@ -42,10 +47,37 @@ tile_set = SubResource("TileSet_ib3bi")
 script = ExtResource("3_isfo8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1594436262]
-position = Vector2(31, 617)
+position = Vector2(31, 724.25)
 shape = SubResource("RectangleShape2D_fyhcv")
 
-[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("4_c3yw3")]
-position = Vector2(16, -1067)
+[node name="SkinwalkerClark" parent="." unique_id=1373261813 instance=ExtResource("4_002ex")]
+position = Vector2(34, -1356)
+
+[node name="Camera2D" type="Camera2D" parent="SkinwalkerClark" unique_id=185588393]
+zoom = Vector2(0.5, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SkinwalkerClark" unique_id=973144510]
+shape = SubResource("CircleShape2D_fyhcv")
+
+[node name="background2" type="Sprite2D" parent="SkinwalkerClark" unique_id=2085773962]
+position = Vector2(-27.50002, -194.50008)
+scale = Vector2(2.3297665, 1.713035)
+texture = ExtResource("5_a0i4l")
+
+[node name="startbutton" type="Sprite2D" parent="SkinwalkerClark" unique_id=436153981]
+
+[node name="timer1" type="Timer" parent="SkinwalkerClark" unique_id=232533482]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[node name="timer2" type="Timer" parent="SkinwalkerClark" unique_id=1903852931]
+
+[node name="timer3" type="Timer" parent="SkinwalkerClark" unique_id=1281717967]
+
+[node name="Sprite2D" type="Sprite2D" parent="SkinwalkerClark" unique_id=533586464]
+texture = ExtResource("6_isfo8")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="timeout" from="SkinwalkerClark/timer1" to="SkinwalkerClark" method="_on_timer_1_timeout"]
+[connection signal="timeout" from="SkinwalkerClark/timer2" to="SkinwalkerClark" method="_on_timer_2_timeout"]
