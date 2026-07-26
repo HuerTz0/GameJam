@@ -2,13 +2,16 @@
 
 [ext_resource type="Script" uid="uid://0q1fcy2kr4jp" path="res://Script/pachinko_2.gd" id="1_chv1c"]
 [ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="2_syao7"]
+[ext_resource type="AudioStream" uid="uid://b1rcaon1336kf" path="res://AudioPlayer/CDVG_Camellia_-_Flamewall_Game_Edit_(mp3.pm).mp3" id="2_tqriu"]
 [ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="3_tqriu"]
 [ext_resource type="PackedScene" uid="uid://d2sett8ythr6a" path="res://Arrows/arrow_up_1.tscn" id="4_lpkeo"]
 [ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_03ij7"]
+[ext_resource type="AudioStream" uid="uid://doooaj76vnhru" path="res://AudioPlayer/dragon-studio-ding-402325.mp3" id="6_lpkeo"]
 [ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="6_wodad"]
 [ext_resource type="PackedScene" uid="uid://c8aliclm2eroy" path="res://Scene/ball.tscn" id="7_1847y"]
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="8_syao7"]
 [ext_resource type="Texture2D" uid="uid://b0484c24veh23" path="res://Sprites/spikeformat1.png" id="8_xvwa1"]
+[ext_resource type="AudioStream" uid="uid://cpxedu1mjiwsd" path="res://AudioPlayer/freesound_community-steam_burst-6822.mp3" id="9_03ij7"]
 [ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="9_xov6n"]
 [ext_resource type="Texture2D" uid="uid://b8dqy4bcu7dwe" path="res://Sprites/wallTilesComplete.png" id="10_48w2p"]
 
@@ -151,7 +154,7 @@ sources/1 = SubResource("TileSetAtlasSource_4p2xr")
 
 [node name="Node2D" type="Node2D" unique_id=94275928]
 script = ExtResource("1_chv1c")
-reload_time = 1.2
+bgm = ExtResource("2_tqriu")
 
 [node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("2_syao7")]
 position = Vector2(8, -52)
@@ -182,6 +185,16 @@ position = Vector2(1528.0001, 3982.0002)
 rotation = 0.76931244
 scale = Vector2(3.2688947, -1.606494)
 next_level = "uid://dimlydi7xnou1"
+
+[node name="ArrowTile Sound" type="AudioStreamPlayer2D" parent="doors and switches" unique_id=1425967674]
+stream = ExtResource("6_lpkeo")
+volume_db = 8.0
+bus = &"SFX"
+
+[node name="Door Sound" type="AudioStreamPlayer2D" parent="doors and switches" unique_id=1408748797]
+stream = ExtResource("9_03ij7")
+pitch_scale = 0.69
+bus = &"SFX"
 
 [node name="balls" type="Node" parent="." unique_id=583225700]
 
