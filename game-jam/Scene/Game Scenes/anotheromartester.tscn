@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://ccjwfcl28233r"]
 
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="1_w4gp0"]
-[ext_resource type="PackedScene" uid="uid://c8aliclm2eroy" path="res://Scene/ball.tscn" id="2_wkdog"]
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/gamemechs/player.tscn" id="1_w4gp0"]
+[ext_resource type="PackedScene" uid="uid://c8aliclm2eroy" path="res://Scene/gamemechs/ball.tscn" id="2_wkdog"]
 [ext_resource type="Texture2D" uid="uid://ci1x7kqoc56ph" path="res://Sprites/tilemap1.png" id="3_wkdog"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fjwug"]

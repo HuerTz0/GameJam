@@ -2,11 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://cp08ecdqgd81e" path="res://Sprites/backgroundTilemap.png" id="1_bxxo2"]
 [ext_resource type="Texture2D" uid="uid://b8dqy4bcu7dwe" path="res://Sprites/wallTilesComplete.png" id="2_613ed"]
-[ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/refresh.tscn" id="3_613ed"]
-[ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="3_yxeru"]
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="4_iadg8"]
-[ext_resource type="PackedScene" uid="uid://cn7pbm6gv0r67" path="res://Scene/spike.tscn" id="6_yxeru"]
-[ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="7_iadg8"]
+[ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/gamemechs/refresh.tscn" id="3_613ed"]
+[ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/gamemechs/flag.tscn" id="3_yxeru"]
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/gamemechs/player.tscn" id="4_iadg8"]
+[ext_resource type="PackedScene" path="res://Scene/spike.tscn" id="6_yxeru"]
+[ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/Game Scenes/SceneLoader.tscn" id="7_iadg8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3w127"]
 texture = ExtResource("1_bxxo2")

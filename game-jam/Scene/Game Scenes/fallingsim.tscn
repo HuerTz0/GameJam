@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://du30c51wdhdfk"]
 
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="1_qcrbv"]
-[ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="2_m1ici"]
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/gamemechs/player.tscn" id="1_86kqm"]
+[ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="2_14d4c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spyyq"]
-texture = ExtResource("2_m1ici")
+texture = ExtResource("2_14d4c")
 texture_region_size = Vector2i(64, 64)
 2:0/0 = 0
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
@@ -38,7 +38,7 @@ sources/0 = SubResource("TileSetAtlasSource_spyyq")
 
 [node name="fallingsim" type="Node2D" unique_id=104120314]
 
-[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("1_qcrbv")]
+[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("1_86kqm")]
 position = Vector2(17, 3)
 
 [node name="blocks" type="TileMapLayer" parent="." unique_id=1192925141]

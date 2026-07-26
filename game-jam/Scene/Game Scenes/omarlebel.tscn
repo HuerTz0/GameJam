@@ -1,19 +1,19 @@
 [gd_scene format=4 uid="uid://dy3xl7fwjdyre"]
 
-[ext_resource type="Script" uid="uid://cwicsdfnjq0om" path="res://Script/omarlebel.gd" id="1_57bqq"]
-[ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="1_j5wkb"]
-[ext_resource type="Texture2D" uid="uid://b0484c24veh23" path="res://Sprites/spikeformat1.png" id="2_liyor"]
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="3_coibp"]
-[ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/refresh.tscn" id="4_p8kpw"]
-[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="5_3vals"]
-[ext_resource type="PackedScene" uid="uid://d2sett8ythr6a" path="res://Arrows/arrow_up_1.tscn" id="6_0xamh"]
-[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Arrows/arrow_up_2.tscn" id="7_ql0qh"]
-[ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="8_r1gwk"]
-[ext_resource type="PackedScene" uid="uid://foft7fkhbrmb" path="res://Arrows/arrow_up_3.tscn" id="9_0xamh"]
-[ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/SceneLoader.tscn" id="11_ql0qh"]
+[ext_resource type="Script" uid="uid://cwicsdfnjq0om" path="res://Script/omarlebel.gd" id="1_4l5p8"]
+[ext_resource type="PackedScene" uid="uid://drcsf638cbt5l" path="res://Scene/gamemechs/refresh.tscn" id="2_sauni"]
+[ext_resource type="Texture2D" uid="uid://j28p78wte0kt" path="res://Sprites/wallTiles.png" id="3_plaoo"]
+[ext_resource type="Texture2D" uid="uid://b0484c24veh23" path="res://Sprites/spikeformat1.png" id="4_6nw3g"]
+[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/gamemechs/door.tscn" id="5_svys5"]
+[ext_resource type="PackedScene" uid="uid://d2sett8ythr6a" path="res://Scene/gamemechs/Arrows/arrow_up_1.tscn" id="6_3fjp3"]
+[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/gamemechs/Arrows/arrow_up_2.tscn" id="7_rb4se"]
+[ext_resource type="PackedScene" uid="uid://foft7fkhbrmb" path="res://Scene/gamemechs/Arrows/arrow_up_3.tscn" id="8_vimfi"]
+[ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/gamemechs/box_manager.tscn" id="9_wyyu1"]
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/gamemechs/player.tscn" id="10_h7nmh"]
+[ext_resource type="PackedScene" uid="uid://b18sl7d8iso1y" path="res://Scene/Game Scenes/SceneLoader.tscn" id="11_ay5w5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nnq5f"]
-texture = ExtResource("1_j5wkb")
+texture = ExtResource("3_plaoo")
 texture_region_size = Vector2i(64, 64)
 2:0/0 = 0
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
@@ -46,7 +46,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_nnq5f")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_21r4m"]
-texture = ExtResource("2_liyor")
+texture = ExtResource("4_6nw3g")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-0.273201, -32, 32, 32, -32, 32)
@@ -57,36 +57,36 @@ physics_layer_0/collision_layer = 4
 sources/0 = SubResource("TileSetAtlasSource_21r4m")
 
 [node name="omarlebel" type="Node2D" unique_id=1712209234]
-script = ExtResource("1_57bqq")
+script = ExtResource("1_4l5p8")
 reload_time = 10.0
 
 [node name="Refreshes" type="Node" parent="." unique_id=1370222112]
 
-[node name="Refresh" parent="Refreshes" unique_id=496578676 instance=ExtResource("4_p8kpw")]
+[node name="Refresh" parent="Refreshes" unique_id=496578676 instance=ExtResource("2_sauni")]
 position = Vector2(310, 1287)
 
-[node name="Refresh2" parent="Refreshes" unique_id=152188143 instance=ExtResource("4_p8kpw")]
+[node name="Refresh2" parent="Refreshes" unique_id=152188143 instance=ExtResource("2_sauni")]
 position = Vector2(312, 464)
 
-[node name="Refresh3" parent="Refreshes" unique_id=924780705 instance=ExtResource("4_p8kpw")]
+[node name="Refresh3" parent="Refreshes" unique_id=924780705 instance=ExtResource("2_sauni")]
 position = Vector2(-767, 1280)
 
-[node name="Refresh4" parent="Refreshes" unique_id=865823673 instance=ExtResource("4_p8kpw")]
+[node name="Refresh4" parent="Refreshes" unique_id=865823673 instance=ExtResource("2_sauni")]
 position = Vector2(-314, 934)
 
-[node name="Refresh5" parent="Refreshes" unique_id=2635229 instance=ExtResource("4_p8kpw")]
+[node name="Refresh5" parent="Refreshes" unique_id=2635229 instance=ExtResource("2_sauni")]
 position = Vector2(-773, 940)
 
-[node name="Refresh6" parent="Refreshes" unique_id=1804881986 instance=ExtResource("4_p8kpw")]
+[node name="Refresh6" parent="Refreshes" unique_id=1804881986 instance=ExtResource("2_sauni")]
 position = Vector2(307, 127)
 
-[node name="Refresh7" parent="Refreshes" unique_id=1736475776 instance=ExtResource("4_p8kpw")]
+[node name="Refresh7" parent="Refreshes" unique_id=1736475776 instance=ExtResource("2_sauni")]
 position = Vector2(-58, 453)
 
-[node name="Refresh8" parent="Refreshes" unique_id=1291885452 instance=ExtResource("4_p8kpw")]
+[node name="Refresh8" parent="Refreshes" unique_id=1291885452 instance=ExtResource("2_sauni")]
 position = Vector2(-65, 122)
 
-[node name="Refresh9" parent="Refreshes" unique_id=1758695145 instance=ExtResource("4_p8kpw")]
+[node name="Refresh9" parent="Refreshes" unique_id=1758695145 instance=ExtResource("2_sauni")]
 position = Vector2(-44, 1279)
 
 [node name="blocks" type="TileMapLayer" parent="." unique_id=1922612600]
@@ -97,28 +97,28 @@ tile_set = SubResource("TileSet_fyhcv")
 tile_map_data = PackedByteArray("AAADAAkAAAAAAAAAAFADAAoAAAAAAAAAAFADAAsAAAAAAAAAAFADAAwAAAAAAAAAAFAGAAkAAAAAAAAAAGAGAAoAAAAAAAAAAGAGAAsAAAAAAAAAAGAGAAwAAAAAAAAAAGAGAA0AAAAAAAAAAGAGAA4AAAAAAAAAAGAGAA8AAAAAAAAAAGAGABAAAAAAAAAAAGD//xEAAAAAAAAAADAAABEAAAAAAAAAADABABEAAAAAAAAAADACABEAAAAAAAAAADADABAAAAAAAAAAAFADAA8AAAAAAAAAAFADAA4AAAAAAAAAAFADAA0AAAAAAAAAAFAGABYAAAAAAAAAAAAFABYAAAAAAAAAAAAEABYAAAAAAAAAAAADABYAAAAAAAAAAAACABYAAAAAAAAAAAABABYAAAAAAAAAAAAAABYAAAAAAAAAAAD//xYAAAAAAAAAAAD+/xYAAAAAAAAAAAD9/xYAAAAAAAAAAAD1/xYAAAAAAAAAAAD2/xYAAAAAAAAAAAD3/xYAAAAAAAAAAAD4/xYAAAAAAAAAAADy/xYAAAAAAAAAAADx/xYAAAAAAAAAAADw/xYAAAAAAAAAAADw/xUAAAAAAAAAAFDw/xQAAAAAAAAAAFDw/xMAAAAAAAAAAFDw/xIAAAAAAAAAAFDw/xEAAAAAAAAAAFDw/xAAAAAAAAAAAFDw/w8AAAAAAAAAAFDw/w4AAAAAAAAAAFDw/w0AAAAAAAAAAFDw/wwAAAAAAAAAAFDw/wsAAAAAAAAAAFDx/wsAAAAAAAAAADDy/wsAAAAAAAAAADDz/wsAAAAAAAAAADD0/wsAAAAAAAAAADD1/wsAAAAAAAAAADD2/wsAAAAAAAAAADD3/wsAAAAAAAAAADD4/wsAAAAAAAAAADD5/wsAAAAAAAAAADD6/wsAAAAAAAAAADD7/wsAAAAAAAAAADD8/wsAAAAAAAAAADD9/wsAAAAAAAAAADD+/wsAAAAAAAAAAGD+/wwAAAAAAAAAAGD+/w0AAAAAAAAAAGD+/w4AAAAAAAAAAGD+/w8AAAAAAAAAAGD+/xAAAAAAAAAAAGAHABYAAAAAAAAAAAAIABYAAAAAAAAAAAAIABUAAAAAAAAAAGAIABQAAAAAAAAAAGAIABMAAAAAAAAAAGAIABIAAAAAAAAAAGAIABEAAAAAAAAAAGAHABEAAAAAAAAAADDz/xYAAAAAAAAAAAD0/xYAAAAAAAAAAAA=")
 tile_set = SubResource("TileSet_ib3bi")
 
-[node name="door" parent="." unique_id=2043280330 instance=ExtResource("5_3vals")]
+[node name="door" parent="." unique_id=2043280330 instance=ExtResource("5_svys5")]
 position = Vector2(-320, 1504)
 
-[node name="arrow1" parent="." unique_id=1316184306 instance=ExtResource("6_0xamh")]
+[node name="arrow1" parent="." unique_id=1316184306 instance=ExtResource("6_3fjp3")]
 position = Vector2(316, 918)
 rotation = -3.1415927
 
-[node name="arrow2" parent="." unique_id=570770058 instance=ExtResource("7_ql0qh")]
+[node name="arrow2" parent="." unique_id=570770058 instance=ExtResource("7_rb4se")]
 position = Vector2(-325, 1277)
 rotation = 1.5707964
 
-[node name="arrow3" parent="." unique_id=543406644 instance=ExtResource("9_0xamh")]
+[node name="arrow3" parent="." unique_id=543406644 instance=ExtResource("8_vimfi")]
 position = Vector2(-768, 1099)
 
-[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("8_r1gwk")]
+[node name="BoxManager" parent="." unique_id=430235215 node_paths=PackedStringArray("sequence_boxes", "connected_door") instance=ExtResource("9_wyyu1")]
 sequence_boxes = [NodePath("../arrow1"), NodePath("../arrow2"), NodePath("../arrow3")]
 connected_door = NodePath("../door")
 
-[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("3_coibp")]
+[node name="CharacterBody2D" parent="." unique_id=516391565 instance=ExtResource("10_h7nmh")]
 z_index = 1
 position = Vector2(-86, 461)
 
-[node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ql0qh")]
+[node name="SceneLoader" parent="." unique_id=1051938368 instance=ExtResource("11_ay5w5")]
 position = Vector2(-320, 1556)
 next_level = "uid://b66kkfm2gcbus"

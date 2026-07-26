@@ -1,14 +1,14 @@
 [gd_scene format=4 uid="uid://byvo5ou36lemd"]
 
 [ext_resource type="Texture2D" uid="uid://b12xlubjyw83k" path="res://Sprites/world_tileset.png" id="1_wtcfe"]
-[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/player.tscn" id="2_0e48y"]
-[ext_resource type="PackedScene" uid="uid://cn7pbm6gv0r67" path="res://Scene/spike.tscn" id="3_epypp"]
-[ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/flag.tscn" id="4_0hol4"]
-[ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/box_manager.tscn" id="5_q6r6c"]
-[ext_resource type="PackedScene" uid="uid://dacsrrrxal173" path="res://Scene/slime.tscn" id="6_ir8iy"]
-[ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Arrows/arrow_across_1.tscn" id="6_kdubu"]
-[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Arrows/arrow_up_2.tscn" id="7_d21ai"]
-[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/door.tscn" id="8_rj586"]
+[ext_resource type="PackedScene" uid="uid://vt0lpy0sbfbi" path="res://Scene/gamemechs/player.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" path="res://Scene/spike.tscn" id="3_epypp"]
+[ext_resource type="PackedScene" uid="uid://crules8symvjo" path="res://Scene/gamemechs/flag.tscn" id="4_0hol4"]
+[ext_resource type="PackedScene" uid="uid://bxowph6v77wfx" path="res://Scene/gamemechs/box_manager.tscn" id="5_q6r6c"]
+[ext_resource type="PackedScene" uid="uid://dacsrrrxal173" path="res://Scene/gamemechs/slime.tscn" id="6_ir8iy"]
+[ext_resource type="PackedScene" uid="uid://mkeu3qx470jx" path="res://Scene/gamemechs/Arrows/arrow_across_1.tscn" id="6_kdubu"]
+[ext_resource type="PackedScene" uid="uid://b4boiyxrwvllb" path="res://Scene/gamemechs/Arrows/arrow_up_2.tscn" id="7_d21ai"]
+[ext_resource type="PackedScene" uid="uid://mv5sbpkmpj4j" path="res://Scene/gamemechs/door.tscn" id="8_rj586"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
 texture = ExtResource("1_wtcfe")

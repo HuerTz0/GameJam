@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://vt0lpy0sbfbi"]
 
 [ext_resource type="Script" uid="uid://063y1toeugyo" path="res://Script/player.gd" id="1_kelma"]
-[ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/hitbox.tscn" id="2_ivevv"]
+[ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/gamemechs/hitbox.tscn" id="2_ivevv"]
 [ext_resource type="Texture2D" uid="uid://sl0f57xfls18" path="res://Sprites/pirateSpritefalling.png" id="3_ivevv"]
 [ext_resource type="Texture2D" uid="uid://b8ga50b0tc3dc" path="res://Sprites/pirateSpriteattacking.png" id="3_r6jsd"]
 [ext_resource type="Script" uid="uid://ty2run5tybc3" path="res://Script/hurtbox.gd" id="3_xa75v"]
+<<<<<<< Updated upstream:game-jam/Scene/player.tscn
 [ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/wheel.tscn" id="4_58ae2"]
 [ext_resource type="AudioStream" uid="uid://ckslfwn5uplxx" path="res://Audio/roblox-sword.mp3" id="7_p6qlh"]
+=======
+[ext_resource type="PackedScene" uid="uid://cb0nb3d8r771b" path="res://Scene/gamemechs/wheel.tscn" id="4_58ae2"]
+>>>>>>> Stashed changes:game-jam/Scene/gamemechs/player.tscn
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b4p6c"]
 size = Vector2(2, 1.7070314)

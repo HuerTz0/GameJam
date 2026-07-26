@@ -2,9 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://bkkmwhuosv7rr" path="res://Sprites/slime.png" id="1_bpba4"]
 [ext_resource type="Script" uid="uid://bwncshgrjvfor" path="res://Script/slime.gd" id="1_ssh8c"]
+<<<<<<< Updated upstream:game-jam/Scene/slime.tscn
 [ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/hitbox.tscn" id="2_bte5j"]
 [ext_resource type="PackedScene" uid="uid://dlr3dijt1ybqv" path="res://Scene/hurtbox.tscn" id="2_vnxak"]
 [ext_resource type="AudioStream" uid="uid://cega6s6gv3w6y" path="res://Audio/751340__qubodup__slime-death.mp3" id="5_efpik"]
+=======
+[ext_resource type="PackedScene" uid="uid://bmn743cwqubue" path="res://Scene/gamemechs/hitbox.tscn" id="2_bte5j"]
+[ext_resource type="PackedScene" uid="uid://dlr3dijt1ybqv" path="res://Scene/gamemechs/hurtbox.tscn" id="2_vnxak"]
+>>>>>>> Stashed changes:game-jam/Scene/gamemechs/slime.tscn
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86v2s"]
 size = Vector2(72, 43)

@@ -28,6 +28,12 @@ Global="*uid://cytbu63u2vwv4"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[file_customization]
+
+folder_colors={
+"res://Scene/gamemechs/": "orange"
+}
+
 [input]
 
 Left={

@@ -1,6 +1,6 @@
 extends RigidBody2D
-@onready var character_body_2d: CharacterBody2D = $"../CharacterBody2D"
-const force_strength: float = 500
+@onready var character_body_2d: CharacterBody2D = $"../../CharacterBody2D"
+const force_strength: float = 1000
 
 var dir:float = 0
 # Called when the node enters the scene tree for the first time.
